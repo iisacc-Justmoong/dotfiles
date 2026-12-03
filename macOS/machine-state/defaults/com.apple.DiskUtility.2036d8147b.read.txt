@@ -3,8 +3,8 @@
     NSNavPanelExpandedSizeForOpenMode = "{880, 448}";
     NSOSPLastRootDirectory = {length = 680, bytes = 0x626f6f6b a8020000 00000510 40000000 ... 04000000 00000000 };
     "NSSplitView Subview Frames SUMainWindow" =     (
-        "0.000000, 0.000000, 264.000000, 725.000000, NO, NO",
-        "264.000000, 0.000000, 667.000000, 725.000000, NO, NO"
+        "0.000000, 0.000000, 264.000000, 533.000000, NO, NO",
+        "264.000000, 0.000000, 664.000000, 533.000000, NO, NO"
     );
     "NSToolbar Configuration kMainToolbarIdentifier" =     {
         "TB Display Mode" = 1;
@@ -12,7 +12,8 @@
         "TB Is Shown" = 1;
         "TB Size Mode" = 1;
     };
-    "NSWindow Frame MainWindow" = "654 269 931 725 0 0 2560 1410 ";
-    "NSWindow Frame OperationProgress" = "1035 571 475 174 0 0 2560 1410 ";
+    "NSWindow Frame MainWindow" = "461 477 928 533 0 0 2560 1410 ";
+    "NSWindow Frame OperationProgress" = "688 575 475 370 0 0 2560 1410 ";
+    "OperationProgress DetailsVisible" = 1;
     "advanced-image-options" = 1;
 }

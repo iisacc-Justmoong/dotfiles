@@ -24,15 +24,15 @@
                         status = Disabled;
                     };
                     music =                     {
-                        bundleAdamId = 6450018439;
                         expirationDate = 1796202045000;
+                        gracePeriodDialogCount = 0;
+                        gracePeriodExpirationDate = 1798621245000;
                         hasOfflineSlots = 1;
                         initialPurchaseTimestamp = 1679512430000;
                         isAdmin = 0;
-                        isAutoRenewEnabled = 1;
+                        isAutoRenewEnabled = 0;
                         isCipFunded = 0;
                         isFamilySubscription = 0;
-                        isInFreePeriod = 0;
                         isInFreeTrial = 0;
                         isNotEligibleForFreeTrial = 1;
                         isPurchaser = 1;

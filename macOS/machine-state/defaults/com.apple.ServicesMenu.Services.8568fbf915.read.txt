@@ -1107,12 +1107,12 @@
                 NSUUID = {length = 20, bytes = 0xb2f07f415fa9a00c9ef0d5bd7e275ea20487fcf0};
             },
                         {
-                NSBundleIdentifier = "com.googlecode.iterm2";
-                NSBundlePath = "/Applications/iTerm.app";
+                NSBundleIdentifier = "com.cmuxterm.app";
+                NSBundlePath = "/Applications/cmux.app";
                 NSKeyEquivalent =                 {
                 };
                 NSMenuItem =                 {
-                    default = "New iTerm2 Tab Here";
+                    default = "New cmux Workspace Here";
                 };
                 NSMessage = openTab;
                 NSRequiredContext =                 {
@@ -1122,15 +1122,15 @@
                     NSFilenamesPboardType,
                     "public.plain-text"
                 );
-                NSUUID = {length = 20, bytes = 0x27a1bc994bb2be0099b121900bc708db640da603};
+                NSUUID = {length = 20, bytes = 0x2106fd9aeb5ffb51406c6df374f951d0b7349821};
             },
                         {
-                NSBundleIdentifier = "com.googlecode.iterm2";
-                NSBundlePath = "/Applications/iTerm.app";
+                NSBundleIdentifier = "com.cmuxterm.app";
+                NSBundlePath = "/Applications/cmux.app";
                 NSKeyEquivalent =                 {
                 };
                 NSMenuItem =                 {
-                    default = "New iTerm2 Window Here";
+                    default = "New cmux Window Here";
                 };
                 NSMessage = openWindow;
                 NSRequiredContext =                 {
@@ -1140,38 +1140,7 @@
                     NSFilenamesPboardType,
                     "public.plain-text"
                 );
-                NSUUID = {length = 20, bytes = 0x10e0690fbf28143718e2d0e312b3b08ce940c455};
-            },
-                        {
-                NSBundleIdentifier = "com.pixelmatorteam.pixelmator.x";
-                NSBundlePath = "/Applications/Pixelmator Pro.app";
-                NSKeyEquivalent =                 {
-                };
-                NSMenuItem =                 {
-                    default = "Open with Pixelmator Pro";
-                };
-                NSMessage = loadDataFromExternalSource;
-                NSPortName = PixelmatorPro;
-                NSSendFileTypes =                 (
-                    "public.image"
-                );
-                NSSendTypes =                 (
-                    NSPasteboardTypeTIFF
-                );
-                NSUUID = {length = 20, bytes = 0x674d86bbaf525dc9847e58587fdfe72366a9181f};
-            },
-                        {
-                NSBundleIdentifier = "com.pixelmatorteam.pixelmator.x";
-                NSBundlePath = "/Applications/Pixelmator Pro.app";
-                NSKeyEquivalent =                 {
-                };
-                NSMenuItem =                 {
-                };
-                NSMessage = openSelection;
-                NSSendTypes =                 (
-                    "public.rtf"
-                );
-                NSUUID = {length = 20, bytes = 0xe0ae3bb808a733ca922eb0c2eb1673ce03ee1f07};
+                NSUUID = {length = 20, bytes = 0x562fc2dad71bef284c4071a11b3982e53892ab5f};
             }
         );
         CFVersion = 2;

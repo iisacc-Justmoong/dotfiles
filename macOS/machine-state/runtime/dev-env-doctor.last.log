@@ -22,8 +22,9 @@
 [WARN] qtpaths is not available
 
 === Brewfile Drift ===
-[OK] Brewfile required entries are all installed
-[WARN] Extra formula: 76, extra cask: 6
+[WARN] Missing formula: 0, missing cask: 1
+iterm2
+[WARN] Extra formula: 79, extra cask: 7
 brotli
 ca-certificates
 cairo
@@ -39,17 +40,18 @@ gh
 giflib
 git-lfs
 git-xet
+gitea
 glib
 gmp
 graphite2
 harfbuzz
-hf
 antigravity-ide
+cmux
 cursor
 google-drive
 google-gemini
 netnewswire
-steam
+obs
 
 === Zsh Environment Snapshot ===
 QT_PREFIX=
@@ -63,4 +65,4 @@ DOTNET=
 [OK] zsh clean environment probe completed
 
 === Summary ===
-OK=15 WARN=7 FAIL=0
+OK=14 WARN=8 FAIL=0

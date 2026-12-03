@@ -1,29 +1,19 @@
 {
     AccessibilityHearingNearby =     {
         IncomingData =         {
-            TimeStamp = "2026-11-19 14:27:36:68";
-            TotalCount = 4;
+            TimeStamp = "2026-11-29 15:51:49:34";
+            TotalCount = 2;
             "com.apple.heard.xpc" =             {
-                Count = 4;
+                Count = 2;
                 TimeStamps =                 (
                                         (
-                        "2026-11-19 14:27:36:68",
-                        655,
+                        "2026-11-29 15:51:49:34",
+                        673,
                         "New XPC"
                     ),
                                         (
-                        "2026-11-19 14:27:36:68",
-                        655,
-                        "RegisterForAvailableDevicesUpdates (2)"
-                    ),
-                                        (
-                        "2026-11-19 20:39:35:50",
-                        655,
-                        "New XPC"
-                    ),
-                                        (
-                        "2026-11-19 20:39:35:51",
-                        655,
+                        "2026-11-29 15:51:49:35",
+                        673,
                         "RegisterForDevicesUpdates (4)"
                     )
                 );

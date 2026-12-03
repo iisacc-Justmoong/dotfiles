@@ -65,8 +65,16 @@
             );
         };
         illustrator =         {
-            "application-path" = "/Applications/Adobe Illustrator 2026/Adobe Illustrator.app";
+            "application-path" = "/Applications/Adobe Illustrator 2027/Adobe Illustrator.app";
             files =             (
+                                {
+                    "file-path" = "/Volumes/Storage/Workspace/Assets/2026-11-21-minimal-cyan-orb/minimal-cyan-orb.ai";
+                    "file-time" = "2026-11-21 06:31:41 +0000";
+                },
+                                {
+                    "file-path" = "/Volumes/Storage/Workspace/Assets/2026-11-21-minimal-cyan-orb/minimal-cyan-orb.svg";
+                    "file-time" = "2026-11-21 06:31:33 +0000";
+                },
                                 {
                     "file-path" = "/Volumes/Storage/Workspace/Product/Congregation/resources/AppIcon/Congregation.ai";
                     "file-time" = "2026-10-25 06:06:48 +0000";

@@ -2,17 +2,23 @@
     "com.google.Gemini.OmahaMetrics.hadUpdateCheckStateAtBaseline" = 0;
     "com.google.Gemini.OmahaMetrics.hasAttemptedLegacyCleanup" = 1;
     "com.google.Gemini.OmahaMetrics.hasReportedInstall" = 1;
-    "com.google.Gemini.OmahaMetrics.isAppActive" = 0;
-    "com.google.Gemini.OmahaMetrics.lastActiveDay" = 7262;
-    "com.google.Gemini.OmahaMetrics.lastRollcallDay" = 7262;
-    "com.google.Gemini.OmahaMetrics.pingFreshness" = "845C96BC-76D4-47F7-B9FE-C9FBC4D2B266";
+    "com.google.Gemini.OmahaMetrics.isAppActive" = 1;
+    "com.google.Gemini.OmahaMetrics.lastActiveDay" = 7273;
+    "com.google.Gemini.OmahaMetrics.lastRollcallDay" = 7273;
+    "com.google.Gemini.OmahaMetrics.pingFreshness" = "73036A30-812A-436B-A4BB-9092CB37BAB7";
     "com.google.Gemini.streamToCursorHoldShortcutMode" = none;
     "com.google.Gemini.streamToCursorStartStopShortcutMode" = doubleTapFn;
     hasCompletedInitialLoginItemRegistration = 1;
     loginItemEnabled = 1;
+    shortcutRegistrationStatuses =     {
+        "com.google.Gemini.fullChatShortcutMode" = "shiftOptionSpace|0";
+        "com.google.Gemini.miniChatShortcutMode" = "optionSpace|0";
+        "com.google.Gemini.screenshotFullChatShortcutMode" = "shiftCommand7|0";
+    };
     "statusBar_iconStyle" = white;
     "statusBar_isPastOnboarding" = 1;
     "statusBar_showInMenuBar" = 0;
     "updater.driveUpdaterEnabled" = 0;
-    "updater.pendingUpdate" = {length = 289, bytes = 0x7b227665 7273696f 6e223a22 312e3134 ... 31393832 30347d7d };
+    "updater.omahaV4DeltaUpdatesEnabled" = 0;
+    "updater.pendingUpdate" = {length = 289, bytes = 0x7b227265 6d6f7465 4d657461 64617461 ... 362e3135 3537227d };
 }

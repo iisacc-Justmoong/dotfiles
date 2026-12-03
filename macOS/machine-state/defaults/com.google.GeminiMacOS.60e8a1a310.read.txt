@@ -1,19 +1,20 @@
 {
     AVDesktopPlaybackControlsControllerShowsDurationInsteadOfTimeRemainingDefaultsKey = 1;
     NSNavLastUserSetHideExtensionButtonState = 0;
+    NSNavPanelExpandedSizeForOpenMode = "{880, 448}";
     NSNavPanelExpandedSizeForSaveMode = "{880, 448}";
     NSNavPanelExpandedStateForSaveMode = 1;
-    NSOSPLastRootDirectory = {length = 680, bytes = 0x626f6f6b a8020000 00000510 40000000 ... 04000000 00000000 };
+    NSOSPLastRootDirectory = {length = 636, bytes = 0x626f6f6b 7c020000 00000510 40000000 ... 04000000 00000000 };
     "NSWindow Frame SettingsWindow" = "842 299 791 791 0 0 2560 1410 ";
     "WindowBoundsTracker.fullViewFrame" =     (
-        549,
-        92,
-        1482,
-        996
+        508,
+        66,
+        1362,
+        1092
     );
     "WindowBoundsTracker.minichatFrame" =     (
-        1071,
-        169,
+        1080,
+        "161.25",
         400,
         500
     );
@@ -26,36 +27,45 @@
     "app_enableCompileSafeIcons" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "app_enableDriveUpdater" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "app_enableFastLaunch" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
-    "app_enableKeepInDock" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "app_enableKeepInDock" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "app_enableLanguagePickerInSettings" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "app_enableLoginItemConsent" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "app_enableMoveToApplicationsPrompt" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
-    "app_enableRobinGrpcGzipCompression" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "app_enableOmahaV4DeltaUpdates" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "app_enableRobinGrpcGzipCompression" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     areaScreenshotPromotionImpressionCount = 1;
     areaScreenshotPromotionLastShownDate = "1794098616.87522";
     areaScreenshotPromotionPermanentlyDismissed = 1;
     "com.google.Gemini.deviceID" = "B957A945-60B3-52CB-9913-D8AED2786E25";
-    "com.google.GeminiMacOS.firstExecution.systemSettingsClose" = "1.144.9.1499-PROD";
+    "com.google.GeminiMacOS.firstExecution.systemSettingsClose" = "1.147.6.1557-PROD";
     "com.google.GeminiMacOS.hasRegisteredAccessibilityTCC" = 1;
     "com.google.GeminiMacOS.wasPreviouslyTrustedAccessibility" = 1;
     connectedFolderBannerImpressionCount = 1;
     connectedFolderBannerLastShownDate = "1794139200.202799";
-    "discoveryInteractionRecords_114448048746050013777" = {length = 44, bytes = 0x0a2a0a0a 37303738 33343137 3033121c ... d70610fa c79aa301 };
+    "discoveryInteractionRecords_114448048746050013777" = {length = 88, bytes = 0x0a2a0a0a 37303738 33343137 3033121c ... d8061089 a7ffb301 };
     finderExtensionPromotionImpressionCount = 1;
     finderExtensionPromotionLastShownDate = "1794218459.762281";
     finderExtensionPromotionPermanentlyDismissed = 1;
-    "gemini.telemetry.login_daily_device_state" = {length = 221, bytes = 0x7b226f76 6572616c 6c537461 7465223a ... 223a3230 3737367d };
+    "gemini.install.quarantine_timestamp" = 1795534318;
+    "gemini.install.source" = quarantine;
+    "gemini.telemetry.login_daily_device_state" = {length = 221, bytes = 0x7b226f76 6572616c 6c537461 7465223a ... 3a747275 657d7d7d };
     hasCompletedSTCDiscoveryFlow = 1;
+    "janus_mail_automation_granted" = 0;
+    "janus_messages_automation_granted" = 0;
+    "janus_notes_automation_granted" = 0;
+    shortcutBaselineRecorded = 1;
     shortcutsEverCustomized = 1;
     stcDiscoveryImpressionCount = 1;
     stcDiscoveryLastShownDate = "1793956561.489624";
     "user1_CodeModeDiscovery.hasDismissedPopover" = 1;
     "user1_ConnectedFolderInputChip.hasDismissedConnectedFolderPopover" = 1;
     "user1_FirstRunChecklistProgress" = {length = 97, bytes = 0x7b226f6e 626f6172 64696e67 53657373 ... 686f776e 223a307d };
+    "user1_allowRemoteAccess" = 1;
     "user1_appMode" = chat;
     "user1_com.google.Gemini.hasSeenArgonOnboarding" = 1;
     "user1_com.google.Gemini.seenNewModelBadgeIDs" =     (
-        Flash4p0
+        Flash4p0,
+        Neon4p0
     );
     "user1_com.google.Gemini.seenSoftBadgeIDs" =     (
         Flash4p0,
@@ -64,29 +74,44 @@
     );
     "user1_com.google.Gemini.selectedBardModeID" = 56fdd199312815e2;
     "user1_com.google.Gemini.selectedModeCategory" = 1;
+    "user1_computerControlEnabled" = 1;
+    "user1_computerControlEverEnabled" = 1;
     "user1_connected_folders_bookmarks" =     {
-        "D936E01B-21BE-46CF-BDEB-940AC46744B1" = {length = 864, bytes = 0x626f6f6b 60030000 00000510 40000000 ... 7c010000 00000000 };
+        "0B9ED5F5-751C-4AC8-BE73-6C25D368BD1C" = {length = 1116, bytes = 0x626f6f6b 5c040000 00000510 40000000 ... 88020000 00000000 };
+        "416D3331-1B6E-46E2-9498-785D2AACB3B1" = {length = 1144, bytes = 0x626f6f6b 78040000 00000510 40000000 ... 74030000 00000000 };
+        "42A7F609-8287-418C-8EE9-29749AE056B9" = {length = 808, bytes = 0x626f6f6b 28030000 00000510 40000000 ... 50010000 00000000 };
+        "F349D964-7980-4C54-89B2-CC2248A44D85" = {length = 1128, bytes = 0x626f6f6b 68040000 00000510 40000000 ... a4020000 00000000 };
     };
+    "user1_coworkOnboardingFinished" = 1;
     "user1_disableAgentMode" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_disableSubagentsInlineStatusRow" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableActivityCenter" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableAgentDynamicIsland" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableAgenticPaymentsWebview" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableAndroidRemoteDevicePicker" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableAsyncComponentPunctualRefresh" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
-    "user1_enableAutoUpdateOptIn" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableAutoUpdateOptIn" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableAutodeskBundledMcpTools" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableAvatar" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableBlenderBundledMcpTools" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableBlockRenderCache" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableBlueRemy" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableBundledMcpConsentDialog" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableCUAPreciseBackupsOption" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableCenteredInputPlate" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableChannelsSettings" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableChatScrollPerf" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
-    "user1_enableChatScrollToBottomButton" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableChatScrollToBottomButton" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableChatSidePanelViewModel" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableChatTurnNavigationWidget" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableClientSideSkills" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableCodeMode" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableCodeModeDiscoveryPopover" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableComposerEnterKeySendToggle" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableComputerUseAnyApp" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableConnectedAppsSidebarLink" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableConnectedFoldersPerChat" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
-    "user1_enableContentFittedTableColumns" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableContentFittedTableColumns" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableCookieBootstrap" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableCorpTfRolloutPicker" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableCustomizePage" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
@@ -121,13 +146,15 @@
     "user1_enableInactiveWindowDimming" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableIncrementalNativeTextTable" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableInlineToSidePanel" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableInputConvergenceAttachmentStyle" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableInputRedesign" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableIntuitiveEditBackgroundSaveProgressIndicator" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableIntuitiveImageEditing" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableJanusRequestConnectedFolders" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableKeepCodeModeWebViewAlive" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableLargerImagePreviewsInChat" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableLegacyLatexTypesetter" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
-    "user1_enableLocalCCTool" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableLocalCCTool" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableLocalMcpDirectTools" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMacOSOSNotifications" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMacOSSystemVoice" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
@@ -137,19 +164,25 @@
     "user1_enableMauiContentBlockRendering" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableMcpCustomLocal" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableMcpToolUiFrame" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableMentionsVisibleItemsLimitAndOrdering" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableMessageRenderEngine" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMessagesBundledMcpTools" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMiniAppContentBlock" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMinichatPersistence" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMosaicWatermark" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableMultiWindow" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableNativeInstructionsSettings" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableNativeMaps" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableNativeSharingFlow" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableNetworkAccessAllowForChat" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableNotebookConsentFlow" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableObsidianBundledMcpTools" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableOnboardingQuietPeriod" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableOngoingWorkQuitWarning" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableOobeV7Copy" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableP42MentionsConvergence" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableP42SideNav" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enablePeriodicTableEasterEgg" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enablePlugins" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enablePluginsInTaskMode" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enablePlusMenuLowUsageToolDemotion" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
@@ -162,16 +195,20 @@
     "user1_enableRecommendedSkillsInMentionsMenu" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableRemoteControl" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableRemyChatConvergence" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableRemyChatConvergenceSetRemyFeatureMode" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableRemyConfirmationBookingCard" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableRemyQuotaPreCheck" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableRemyQuotaStandardChatFallback" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableRemySteering" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableRenameNotebooksToProjects" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableResponseBulletsAndHeadingsFormatting" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableRestoreDraftOnRestart" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableReturnToNewChat" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableRichNativeTextTable" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableScheduledTasksFreeTierTimeWindows" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableScheduledTasksP42Refactor" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableSharedChatRendering" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableSharedConversationModel" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSharedGmailCardView" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSharedSidenav" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSidebarScrollPerf" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
@@ -181,13 +218,18 @@
     "user1_enableSkillsMenuLink" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableSkillsSharing" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableSkillsSharingV2" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableSparkBackgroundTasks" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableSparkOverviewPanel" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSpotlightIndexing" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableStcAlwaysDelegateShortcut" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableStcTranscriptionHistory" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableSuggestedLocalFolders" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSuperpowerActivationNux" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSuperpowerCards" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableSuperprojectVerticals" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableSuperprojects" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableThinkingAndSourcesSidePanel" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
+    "user1_enableThumbsDownFeedbackForm" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableToolMention" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableTouchdownPrefetch" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableTranscriptionlessVoiceQuery" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
@@ -197,16 +239,24 @@
     "user1_enableVideoDurationCompanion" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableVideoGenTemplates" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableVoiceSamplePreview" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
+    "user1_enableWebViewDiagnosticLogging" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enableWideTablesAndScrolling" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableWindowShareAttachmentChips" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_enableWorkspaceInlineEditing" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_enable_smart_model_selection" = 1;
     "user1_enforceComputerUseFeatureGate" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_gemini_use_macos_system_voice" = 0;
+    "user1_isRemyOnboardingKoreaRegion" = {length = 28, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 223a7472 75657d7d };
     "user1_isSidebarVisible" = 1;
     "user1_maxActiveSkillCount" = {length = 27, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 30223a31 30307d7d };
+    "user1_mentionsVisibleItemsLimitPerSectionEmptyQuery" = {length = 25, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 225f3022 3a357d7d };
+    "user1_mentionsVisibleItemsLimitPerSectionNonEmptyQuery" = {length = 26, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 5f30223a 31307d7d };
     "user1_modePickerDefaultUpsellURL" = {length = 142, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 67726164 65227d7d };
     "user1_modePickerUpsellURLsJSON" = {length = 912, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 6e202020 20227d7d };
+    "user1_onboardingStudyArm" = {length = 25, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 225f3022 3a307d7d };
+    "user1_onboardingWindowMaxDays" = {length = 26, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 5f30223a 31347d7d };
+    "user1_onboardingWindowMaxSessions" = {length = 25, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 225f3022 3a357d7d };
+    "user1_preventSleepDuringTasks" = 0;
     "user1_privacyHelpURL" = {length = 77, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 5f68656c 70227d7d };
     "user1_remy_com.google.Gemini.selectedBardModeID" = 56fdd199312815e2;
     "user1_remy_com.google.Gemini.selectedModeCategory" = 1;
@@ -216,5 +266,6 @@
     "user1_skipCoworkOnboarding" = {length = 29, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 3a66616c 73657d7d };
     "user1_stcUseReasoning" = 0;
     "user1_superpowerCardsPresentation" = {length = 25, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 225f3022 3a307d7d };
+    "user1_warnBeforeQuitting" = 0;
     "user1_zeroStateModeDefaultBehavior" = {length = 25, bytes = 0x7b226465 6661756c 7456616c 7565223a ... 225f3022 3a307d7d };
 }

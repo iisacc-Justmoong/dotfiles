@@ -1,0 +1,2335 @@
+{
+    CCFilesEOL =     {
+        "0B564CAC56BAC0507F000101@AdobeID" =         {
+            Floodgate =             {
+                Expiry = 1795230201;
+                Payload = "{\"api_version\":\"0.1\",\"json_version\":\"0.1\",\"clients\":{\"dva-ccf-eol\":{\"analyticsVersion\":\"1.0\",\"releases\":[]},\"ccfiles_eol_prod\":{\"analyticsVersion\":\"1.0\",\"client_analytics_params\":{\"app_id\":657,\"safe_event_required\":false,\"analytics_required\":false},\"releases\":[{\"bit_index\":-2017,\"release_name\":\"ccfiles_eol_phase_cs_prod\",\"features\":[\"ccfiles_eol_phase\"],\"meta\":[{\"k\":\"ccfiles_eol_phase\",\"v\":\"NkU=\"}]}]}},\"ttl\":300}";
+            };
+        };
+    };
+    "FeatureCache_Floodgate" =     {
+        Expiry = 1795144100;
+        "NewFG_Prod" =         {
+            Payload = kOn;
+            State = 1;
+        };
+        "PPro.CaptionsTranslation" =         {
+            Payload = kOn;
+            State = 1;
+        };
+        "PPro.MultipleActiveCaptions" =         {
+            Payload = kOn;
+            State = 1;
+        };
+        "PPro.MultipleCaptionsExport" =         {
+            Payload = kOn;
+            State = 1;
+        };
+    };
+    "FirstLaunch27.0.0" = 0;
+    Language = "en_US";
+    PluginCache =     {
+        "en_US" =         {
+            "AAFProjectConverter_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                ProjectConverter =                 {
+                    CanOpen = 1;
+                    CanSave = 1;
+                    OpenDisplayName = AAF;
+                    OpenFileFilterString = "AAF (*.aaf)*.aaf";
+                    OpenFormatDescription = "AAF (*.aaf)";
+                    OpenPriority = 0;
+                    OpenSupportedExtensions = "*.aaf";
+                    "Plugin Factory Guid" = "2d887736-82fa-4239-9b42-9019215e470d";
+                    PrepareProject = 1;
+                    SaveDisplayName = AAF;
+                    SaveFileFilterString = "AAF (*.aaf)*.aaf";
+                    SaveFormatDescription = "AAF (*.aaf)";
+                    SaveRequiresActiveSequence = 1;
+                    SaveSupportedExtensions = "*.aaf";
+                };
+                TimeStampHashGuid = "744402cb-e275-3392-038a-ff0d00000026";
+            };
+            "AEASCCDL_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 0;
+                    AEVFFlags2 = 256;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EffectDescription = "Applies standardized color decision controls for primary color correction and grading.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE AEASCCDL";
+                    Name = "ASC CDL";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/AscCdl=Asc Cdl\", \"$$$/dva/Plugin/Keywords/Asc=Asc\", \"$$$/dva/Plugin/Keywords/Cdl=Cdl\", \"$$$/dva/Plugin/Keywords/ColorGrading=Color Grading\", \"$$$/dva/Plugin/Keywords/SlopeOffsetPower=Slope Offset Power\", \"$$$/dva/Plugin/Keywords/ToneMapping=Tone Mapping\", \"$$$/dva/Plugin/Keywords/CameraLog=Camera Log\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Color Correction";
+                    EffectDescription = "Applies standardized color decision controls for primary color correction and grading.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE AEASCCDL";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE AEASCCDL";
+                    Name = "ASC CDL";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/AscCdl=Asc Cdl\", \"$$$/dva/Plugin/Keywords/Asc=Asc\", \"$$$/dva/Plugin/Keywords/Cdl=Cdl\", \"$$$/dva/Plugin/Keywords/ColorGrading=Color Grading\", \"$$$/dva/Plugin/Keywords/SlopeOffsetPower=Slope Offset Power\", \"$$$/dva/Plugin/Keywords/ToneMapping=Tone Mapping\", \"$$$/dva/Plugin/Keywords/CameraLog=Camera Log\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "0b0e1d25-afc7-bcf1-6ade-0d8d0000001b";
+            };
+            "AEArriRawMXFSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE ARRIRAW MXF.SourceSettings";
+                    Name = "MXF/ARRIRAW Development Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "96cd12af-6f2f-4d43-a534-abf80000002d";
+            };
+            "AEArriRawSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE ARRIRAW.SourceSettings";
+                    Name = "ARRIRAW Development Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "62dc9318-1a1e-9e91-1b48-6e040000002a";
+            };
+            "AEBlackAndWhite_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67141696;
+                    AEVFFlags2 = 32;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EffectDescription = "Converts the image to grayscale for a monochrome look.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Black & White";
+                    Name = "Black & White";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/BlackAmpersandWhite=Black & White\", \"$$$/dva/Plugin/Keywords/BlackWhite=Black White\", \"$$$/dva/Plugin/Keywords/Black=Black\", \"$$$/dva/Plugin/Keywords/White=White\", \"$$$/dva/Plugin/Keywords/BlackAndWhite=Black And White\", \"$$$/dva/Plugin/Keywords/Grayscale=Grayscale\", \"$$$/dva/Plugin/Keywords/Greyscale=Greyscale\", \"$$$/dva/Plugin/Keywords/Monochrome=Monochrome\", \"$$$/dva/Plugin/Keywords/BAmpersandw=B&w\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "a06fc308-1a68-1d5c-32ff-a7b000000022";
+            };
+            "AECanonRawSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE CanonRaw.SourceSettings";
+                    Name = "Canon Cinema RAW Light Source Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "add68a0c-52be-78b7-fb7f-adc10000002b";
+            };
+            "AEFilterCPUTest_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 1;
+                TimeStampHashGuid = "6f2041fd-ba2c-42b0-799e-728e00000022";
+            };
+            "AEFilterColorAndContrast_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238848;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color And Contrast";
+                    Name = "Color And Contrast";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "f260cc66-6f30-13ff-9bf0-15360000002b";
+            };
+            "AEFilterColorFilm_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69239360;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Styles";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Film";
+                    Name = "Film Color";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "5ae40dbe-0906-5a43-5f4d-1d3700000024";
+            };
+            "AEFilterColorShift_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238848;
+                    AEVFFlags2 = 1778390016;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Shift";
+                    Name = "Color Shift";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "3e5c94dd-a6a2-e68c-79eb-c0e100000025";
+            };
+            "AEFilterColorTexture_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206592;
+                    AEVFFlags2 = 570430464;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Texture";
+                    Name = Texture;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "0e64c456-7050-1030-a571-5b4200000027";
+            };
+            "AEFilterContrast_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 2097728;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Styles";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Contrast";
+                    Name = Contrast;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "d868d861-197a-8fde-4b0b-b9d800000023";
+            };
+            "AEFilterFlare_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 2097728;
+                    AEVFFlags2 = 570430464;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Styles";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Flare";
+                    Name = Flare;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "a51ffa9f-2df3-33e8-a021-e50f00000020";
+            };
+            "AEFilterGPUTest_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 1;
+                TimeStampHashGuid = "f9a02776-d361-ddfc-a388-d3f400000022";
+            };
+            "AEFilterHSLMask_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238848;
+                    AEVFFlags2 = 1778390016;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE HSLMask";
+                    Name = "HSL Mask";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "f9e16542-4842-4120-c731-a82800000022";
+            };
+            "AEFilterLUTTransform_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206592;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE LUT Transform";
+                    Name = "LUT Transform";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "1709cc89-bcca-1452-266a-688d00000027";
+            };
+            "AEFilterMidtones_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 2097728;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Styles";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Midtones";
+                    Name = Midtones;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "318dd09f-8b1b-958e-55b4-a6d600000023";
+            };
+            "AEFilterRenderTracerCPU_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 1;
+                TimeStampHashGuid = "4447b2ae-66a5-3d19-81cc-b8d60000002a";
+            };
+            "AEFilterRenderTracerGPU_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = Test;
+                    EntryPoint = "EffectMainExtra_CPU_8u";
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE RenderTracer_PrGPU";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE RenderTracer_PrGPU";
+                    Name = "Render Tracer - PrGPU";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                "GPUVideoFilter.1" =                 {
+                    Category = Test;
+                    EntryPoint = "EffectMainExtra_CPU_8u";
+                    "GPUVideoFilter.Index" = 1;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE RenderTracer_PrGPU_FailInit";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE RenderTracer_PrGPU_FailInit";
+                    Name = "Render Tracer - PrGPU FailInit";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                "GPUVideoFilter.2" =                 {
+                    Category = Test;
+                    EntryPoint = "EffectMainExtra_PrAndAEGPU";
+                    "GPUVideoFilter.Index" = 2;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE RenderTracer_PrAndAEGPU";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE RenderTracer_PrAndAEGPU";
+                    Name = "Render Tracer - PrGPU + AEGPU";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                "GPUVideoFilter.3" =                 {
+                    Category = Test;
+                    EntryPoint = "EffectMainExtra_Transition_CPU_8u";
+                    "GPUVideoFilter.Index" = 3;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE RenderTracerT_PrGPU";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE RenderTracerT_PrGPU";
+                    Name = "Render Tracer Transition - PrGPU";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "dbae9fa3-c3ad-ee0d-6712-18b00000002a";
+            };
+            "AEFilterVariableVibrance_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 2097728;
+                    AEVFFlags2 = 637539328;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Styles";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Variable Vibrance";
+                    Name = "Variable Vibrance";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "aade3699-ff88-de92-8fa2-cccc0000002b";
+            };
+            "AEGraphicGroup_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238848;
+                    AEVFFlags2 = 8;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Graphic Group";
+                    Name = "Vector Motion";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "8271360d-13a7-7abf-54b9-6dc000000021";
+            };
+            "AEMPEGSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE MPEG.SourceSettings";
+                    Name = "MPEG Source Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "73afc245-15a3-3f91-86c0-90d400000027";
+            };
+            "AEProResRawSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238848;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE ProResRaw.SourceSettings";
+                    Name = "PRORES RAW Source Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "ae8ad940-68bc-744c-2b50-44250000002c";
+            };
+            "AEProcAmp_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 32832;
+                    AEVFFlags2 = 256;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EffectDescription = "Adjusts brightness, contrast, hue, and saturation for basic image correction.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE ProcAmp";
+                    Name = ProcAmp;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/Procamp=Procamp\", \"$$$/dva/Plugin/Keywords/BrightnessContrast=Brightness Contrast\", \"$$$/dva/Plugin/Keywords/HueSaturation=Hue Saturation\", \"$$$/dva/Plugin/Keywords/VideoAmplifier=Video Amplifier\", \"$$$/dva/Plugin/Keywords/ImageCorrection=Image Correction\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "698eac88-5b43-bd0a-6cd1-f3f80000001c";
+            };
+            "AEREDSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 8;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE RED.SourceSettings";
+                    Name = "RED Source Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "c330c540-1717-73fa-3afd-e8b000000026";
+            };
+            "AESimpleText_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67141700;
+                    AEVFFlags2 = 256;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Utility;
+                    EffectDescription = "Creates a basic text layer for titles or labels.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE PPro SimpleText";
+                    Name = "Simple Text";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/SimpleText=Simple Text\", \"$$$/dva/Plugin/Keywords/Simple=Simple\", \"$$$/dva/Plugin/Keywords/Text=Text\", \"$$$/dva/Plugin/Keywords/TextTool=Text Tool\", \"$$$/dva/Plugin/Keywords/Title=Title\", \"$$$/dva/Plugin/Keywords/Caption=Caption\", \"$$$/dva/Plugin/Keywords/TextLayer=Text Layer\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "de957268-d2d5-f152-fb56-8e030000001f";
+            };
+            "AESonyRawMXFSourceSettings_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69206080;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE ImporterMXF.SourceSettings";
+                    Name = "Sony RAW MXF Source Settings";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "953ae13e-59cd-9db4-e4e3-fcd20000002d";
+            };
+            "AEText_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67142208;
+                    AEVFFlags2 = 8;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Video;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Text";
+                    Name = Text;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = Video;
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE Text";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Text";
+                    Name = Text;
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "2d88e898-0dd7-f5dc-8155-d1bb00000019";
+            };
+            "AETimecode_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 69238852;
+                    AEVFFlags2 = 256;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Obsolete;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE PPro Timecode";
+                    Name = Timecode;
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "569eae86-f477-1a32-4781-d6060000001d";
+            };
+            "AETrackMatteKey_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 32832;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Keying;
+                    EffectDescription = "Uses another clip as a matte to reveal or hide the image.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Legacy Key Track Matte";
+                    Name = "Track Matte Key";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/TrackMatteKey=Track Matte Key\", \"$$$/dva/Plugin/Keywords/Track=Track\", \"$$$/dva/Plugin/Keywords/Matte=Matte\", \"$$$/dva/Plugin/Keywords/Key=Key\", \"$$$/dva/Plugin/Keywords/AlphaMatte=Alpha Matte\", \"$$$/dva/Plugin/Keywords/LumaMatte=Luma Matte\", \"$$$/dva/Plugin/Keywords/MatteKey=Matte Key\", \"$$$/dva/Plugin/Keywords/LayerMatte=Layer Matte\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "7dc75d5b-3b2a-9353-fd9a-cca900000022";
+            };
+            "AEUltraKey_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108928;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Keying;
+                    EffectDescription = "Removes a keyed background using chroma key controls for clean composites.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Ultra Key";
+                    Name = "Ultra Key";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/UltraKey=Ultra Key\", \"$$$/dva/Plugin/Keywords/Ultra=Ultra\", \"$$$/dva/Plugin/Keywords/Key=Key\", \"$$$/dva/Plugin/Keywords/ChromaKey=Chroma Key\", \"$$$/dva/Plugin/Keywords/GreenScreen=Green Screen\", \"$$$/dva/Plugin/Keywords/BlueScreen=Blue Screen\", \"$$$/dva/Plugin/Keywords/BackgroundRemoval=Background Removal\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "55ebdbd6-10ec-c4ae-4b1c-25980000001d";
+            };
+            "ALEProjectConverter_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                ProjectConverter =                 {
+                    CanOpen = 1;
+                    CanSave = 1;
+                    OpenDisplayName = "Avid Log Exchange";
+                    OpenFileFilterString = "Avid Log Exchange (*.ale)*.ale";
+                    OpenFormatDescription = "Avid Log Exchange (*.ale)";
+                    OpenPriority = 0;
+                    OpenSupportedExtensions = "*.ale";
+                    "Plugin Factory Guid" = "2d887736-82fa-4239-9b42-9019215e470d";
+                    PrepareProject = 0;
+                    SaveDisplayName = "Avid Log Exchange";
+                    SaveFileFilterString = "Avid Log Exchange (*.ale)*.ale";
+                    SaveFormatDescription = "Avid Log Exchange (*.ale)";
+                    SaveRequiresActiveSequence = 0;
+                    SaveSupportedExtensions = "*.ale";
+                };
+                TimeStampHashGuid = "871d44ed-797e-a243-ea82-b6b300000026";
+            };
+            "AutoReframe_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67141696;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Transform;
+                    EffectDescription = "Automatically reframes footage to match different aspect ratios.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE AEFilterAutoFramer";
+                    Name = "Auto Reframe";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/AutoReframe=Auto Reframe\", \"$$$/dva/Plugin/Keywords/Auto=Auto\", \"$$$/dva/Plugin/Keywords/Reframe=Reframe\", \"$$$/dva/Plugin/Keywords/ReframeVideo=Reframe Video\", \"$$$/dva/Plugin/Keywords/AspectRatioResize=Aspect Ratio Resize\", \"$$$/dva/Plugin/Keywords/SocialCrop=Social Crop\", \"$$$/dva/Plugin/Keywords/SmartCrop=Smart Crop\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = Transform;
+                    EffectDescription = "Automatically reframes footage to match different aspect ratios.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE AEFilterAutoFramer";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE AEFilterAutoFramer";
+                    Name = "Auto Reframe";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/AutoReframe=Auto Reframe\", \"$$$/dva/Plugin/Keywords/Auto=Auto\", \"$$$/dva/Plugin/Keywords/Reframe=Reframe\", \"$$$/dva/Plugin/Keywords/ReframeVideo=Reframe Video\", \"$$$/dva/Plugin/Keywords/AspectRatioResize=Aspect Ratio Resize\", \"$$$/dva/Plugin/Keywords/SocialCrop=Social Crop\", \"$$$/dva/Plugin/Keywords/SmartCrop=Smart Crop\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "df8e384f-4a4b-d9b2-8a77-412e0000001e";
+            };
+            "BarnDoors_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 100663296;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Wipe;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Barn Doors";
+                    Name = "Barn Doors (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "7c92531d-a2fc-efab-70a6-4a2d0000001c";
+            };
+            "CameraBlur_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 0;
+                    AEVFFlags2 = 100664320;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Blur & Sharpen";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Camera Blur";
+                    Name = "Camera Blur (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "2ef74978-1de6-057c-bfb1-969f0000001d";
+            };
+            "CenterSplit_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 68;
+                    AEVFFlags2 = 637534208;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Slide;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Center Split";
+                    Name = "Center Split (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "635b5a86-3a5b-7a3b-24c8-dba80000001e";
+            };
+            "ClockWipe_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108928;
+                    AEVFFlags2 = 100663552;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Wipe;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Clock Wipe";
+                    Name = "Clock Wipe (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "001612b6-9d46-bc91-8b58-101b0000001c";
+            };
+            "ColorSpaceTransform_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 102761536;
+                    AEVFFlags2 = 1778389056;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Space Transform";
+                    Name = "Color Space Transform";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Color Correction";
+                    EntryPoint = EffectMainExtra;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.ADBE Color Space Transform";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Space Transform";
+                    Name = "Color Space Transform";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "fccaf4fe-2e1a-5dfa-30ea-5ba700000026";
+            };
+            "Color_Key_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 33554496;
+                    AEVFFlags2 = 637534336;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Keying;
+                    EffectDescription = "Keys out a selected color range to isolate subjects or backgrounds.";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Color Key";
+                    Name = "Color Key";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/ColorKey=Color Key\", \"$$$/dva/Plugin/Keywords/Color=Color\", \"$$$/dva/Plugin/Keywords/Key=Key\", \"$$$/dva/Plugin/Keywords/ColourKey=Colour Key\", \"$$$/dva/Plugin/Keywords/ChromaKey=Chroma Key\", \"$$$/dva/Plugin/Keywords/GreenScreen=Green Screen\", \"$$$/dva/Plugin/Keywords/BlueScreen=Blue Screen\", \"$$$/dva/Plugin/Keywords/KeyOutBackground=Key Out Background\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "8bdaa57c-fb4e-0fc3-0e69-34c20000001c";
+            };
+            "ExporterNULL_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                "Exporter 0" =                 {
+                    "Plugin Factory Guid" = "d3092dcf-904a-4a97-b4ca-66aed7540d57";
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "a8cd9c1d-f843-4df7-2211-47980000001f";
+            };
+            "ExporterQuickTimeHost_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                "Exporter 0" =                 {
+                    "Plugin Factory Guid" = "d3092dcf-904a-4a97-b4ca-66aed7540d57";
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "b21ebc98-6786-a7df-32b8-82bf00000028";
+            };
+            "ExporterVFRaw_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                "Exporter 0" =                 {
+                    "Plugin Factory Guid" = "d3092dcf-904a-4a97-b4ca-66aed7540d57";
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "9ce8ef3b-8a2e-b69d-241f-d21300000020";
+            };
+            "FCPXProjectConverter_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                ProjectConverter =                 {
+                    CanOpen = 1;
+                    CanSave = 1;
+                    OpenDisplayName = "FCP XML Interchange Format";
+                    OpenFileFilterString = "FCP XML (*.xml)*.xml";
+                    OpenFormatDescription = "FCP XML (*.xml)";
+                    OpenPriority = 1;
+                    OpenSupportedExtensions = "*.xml";
+                    "Plugin Factory Guid" = "2d887736-82fa-4239-9b42-9019215e470d";
+                    PrepareProject = 0;
+                    SaveDisplayName = "Final Cut Pro XML";
+                    SaveFileFilterString = "Final Cut Pro XML*.xml";
+                    SaveFormatDescription = "Final Cut Pro XML";
+                    SaveRequiresActiveSequence = 0;
+                    SaveSupportedExtensions = "*.xml";
+                };
+                TimeStampHashGuid = "b77bc597-7840-1a64-c97f-9b7200000027";
+            };
+            "GPUAcceleratedRenderer_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "" =                 {
+                    "Plugin Factory Guid" = "1b5bc335-92e5-4479-bd38-d18bedec69b2";
+                };
+                DoNotCache = 1;
+                Ignore = 0;
+                TimeStampHashGuid = "23b090e5-c953-6bb2-22ae-f17200000029";
+            };
+            "HorizontalFlip_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 68;
+                    AEVFFlags2 = 1207959808;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Transform;
+                    EffectDescription = "Flips the image left to right.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Horizontal Flip";
+                    Name = "Horizontal Flip";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/HorizontalFlip=Horizontal Flip\", \"$$$/dva/Plugin/Keywords/Horizontal=Horizontal\", \"$$$/dva/Plugin/Keywords/Flip=Flip\", \"$$$/dva/Plugin/Keywords/FlipHorizontal=Flip Horizontal\", \"$$$/dva/Plugin/Keywords/MirrorFlip=Mirror Flip\", \"$$$/dva/Plugin/Keywords/LeftRightFlip=Left Right Flip\", \"$$$/dva/Plugin/Keywords/InvertHorizontal=Invert Horizontal\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "https://www.adobe.com/go/AE-updates";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "34badcd3-752d-0335-0e41-c55700000021";
+            };
+            "IMFProjectConverter_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                ProjectConverter =                 {
+                    CanOpen = 1;
+                    CanSave = 0;
+                    OpenDisplayName = IMF;
+                    OpenFileFilterString = "IMF (*.xml)*.xml";
+                    OpenFormatDescription = "IMF (*.xml)";
+                    OpenPriority = 0;
+                    OpenSupportedExtensions = "*.xml";
+                    "Plugin Factory Guid" = "2d887736-82fa-4239-9b42-9019215e470d";
+                };
+                TimeStampHashGuid = "c9d9ee2c-9a36-11a6-acb5-7a6800000026";
+            };
+            "ImporterAIDE_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "6eaea8be-bb50-46ec-b60e-86bdbb47d704";
+                };
+            };
+            "ImporterAIEPS_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "4c6bfa46-a558-461e-9616-2047ed4c6fa2";
+                };
+            };
+            "ImporterAIFF_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "e43afb1d-82e9-427c-bab7-5075970aa914";
+                };
+            };
+            "ImporterARRIRAW_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "aa93c917-1931-445d-b5a8-58e0034ae0a3";
+                };
+            };
+            "ImporterBarsAndTone_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "0342e010-0884-48cc-a995-09a96de63fc3";
+                };
+            };
+            "ImporterBlackMatte_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "0232be9c-e983-4e94-9ac2-4045716a10b9";
+                };
+            };
+            "ImporterCaptioning_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 848, bytes = 0x35003400 33003300 38003400 34003300 ... 32000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "30362f9f-edfd-4758-be10-3ef6122ad49e";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 0;
+                    ImpPriority = 1;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "eaeced4b-997e-c373-90a4-4a8200000025";
+            };
+            "ImporterColorMatte_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "46f6d89d-044b-4550-924e-5e01de8af712";
+                };
+            };
+            "ImporterDPX_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "b70c83af-963b-4756-8ed9-58ac5cfae58d";
+                };
+            };
+            "ImporterFFMPEG_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "d2c728d6-363e-480c-bc7c-b6fb0074c9b4";
+                };
+            };
+            "ImporterFrameGen_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Importer =                 {
+                    ImpDrawType = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "8e55b4b3-5595-50e1-6810-275e00000023";
+            };
+            "ImporterGraphics_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "be207c1e-38fa-41fe-9d6c-635deeff0eda";
+                };
+            };
+            "ImporterImageIO_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 256, bytes = 0x31003700 33003400 39003600 30003600 ... 30000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "e824450f-7927-464b-90f1-35224b35c326";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 0;
+                    ImpPriority = 1;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "63f9ff57-796f-aafc-f2fa-53bd00000022";
+            };
+            "ImporterJPEG_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "940bbb9b-3209-42e4-b97e-2513f026f2b9";
+                };
+            };
+            "ImporterLeader_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "c650d010-60e5-419b-a75c-819563eed273";
+                };
+            };
+            "ImporterLumetri_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "712ac4a3-1602-4c72-aad0-4e87f739dd57";
+                };
+            };
+            "ImporterMP3_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 208, bytes = 0x31003200 39003700 31003000 36003200 ... 38000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "00000000-0000-0000-0000-000000000000";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 0;
+                    ImpPriority = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "5a9aa908-6406-14ad-8444-82e50000001e";
+            };
+            "ImporterMP4_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 1;
+                    ImpCanAsync = 1;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 1;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 1;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 134, bytes = 0x31003200 39003700 31003000 31003800 ... 32000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "b31d4d18-24b0-4581-a1de-d91706290642";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 1;
+                    ImpHasSetup = 1;
+                    ImpKeepLoaded = 0;
+                    ImpNoFile = 0;
+                    ImpPriority = 2;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "a531779a-f01b-e460-4cf6-16cb0000001e";
+            };
+            "ImporterMPEG_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "135d5007-2ab2-45a5-badf-bd059f99b05c";
+                };
+            };
+            "ImporterMXF_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "d7336da0-43d5-4b59-9878-465399d39149";
+                };
+            };
+            "ImporterPNG_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "15207a23-cd0c-42a2-9699-fc2b530f6c77";
+                };
+            };
+            "ImporterPSD_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 104, bytes = 0x39003400 33003800 37003000 30003300 ... 30000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "2de2ea5f-2b2f-40ad-ae85-24602172ceaa";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 1;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 0;
+                    ImpPriority = 3;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "821c46e6-74b5-df00-a998-94690000001e";
+            };
+            "ImporterQuickTime_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "6650c3d8-a70b-4003-9c4e-d361453bf050";
+                };
+            };
+            "ImporterRED_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 1;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 1;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 1;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 1;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 1;
+                    ImpDesc0 = {length = 244, bytes = 0x31003300 37003900 30003900 31003400 ... 32000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "12bf1f1b-1804-4d07-adec-d624aef1fefa";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 1;
+                    ImpKeepLoaded = 0;
+                    ImpNoFile = 0;
+                    ImpPriority = 10;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "fd03ac98-b6cb-27aa-2a74-5c7b0000001e";
+            };
+            "ImporterSVG_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Importer =                 {
+                    ImpDrawType = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "6883d99a-c6f9-82af-a0ec-d6230000001e";
+            };
+            "ImporterSensorManager_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 600, bytes = 0x36003800 34003600 30003500 30000a00 ... 34000a00 30000a00 };
+                    ImpDrawType = 0;
+                    ImpFileInfoVersion = "00000000-0000-0000-0000-000000000000";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 0;
+                    ImpPriority = 1;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "3cf3e74a-4b26-219c-7913-a4df00000028";
+            };
+            "ImporterSyntheticCaption_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 1;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 1;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 88, bytes = 0x31003300 39003600 39003200 30003300 ... 30000a00 30000a00 };
+                    ImpDrawType = 1396916560;
+                    ImpFileInfoVersion = "6f55f191-baae-4258-8e76-3338584f0cd7";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 1;
+                    ImpPriority = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "2a4aa61f-4a9e-e364-4f4f-951e0000002b";
+            };
+            "ImporterSyntheticTranscript_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                Importer =                 {
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 1;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 1;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 94, bytes = 0x31003300 39003800 30003300 35003000 ... 30000a00 30000a00 };
+                    ImpDrawType = 1398035024;
+                    ImpFileInfoVersion = "b720a059-e59b-4bcc-a540-3e1ce903b456";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 0;
+                    ImpKeepLoaded = 1;
+                    ImpNoFile = 1;
+                    ImpPriority = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "670f763c-5e91-7dc6-9bd9-0d940000002e";
+            };
+            "ImporterTarga_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "a0b41b83-2a0a-4949-a53f-738265d53bdd";
+                };
+            };
+            "ImporterTiff_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "8ea16747-99a6-4d6b-a970-d1a1674fafe5";
+                };
+            };
+            "ImporterTransparentMatte_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "946fe5e0-4931-4e38-9b50-a821feb9f04d";
+                };
+            };
+            "ImporterVFRaw_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Importer =                 {
+                    ImpDrawType = 0;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+                TimeStampHashGuid = "522ddfa3-f8f0-18d3-f8d5-312900000020";
+            };
+            "ImporterWave_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                Importer =                 {
+                    ImpFileInfoVersion = "69f92d6c-233e-482d-99e4-184b85848b70";
+                };
+            };
+            "Inset_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 637534208;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Wipe;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Inset";
+                    Name = "Inset (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "d970cdad-e4c3-bb8f-8750-522c00000018";
+            };
+            "LightingEffect_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67141632;
+                    AEVFFlags2 = 100664320;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Lights & Glows";
+                    EffectDescription = "Adds a stylized lighting pass with controls for ambient light, highlights, and bump effects.";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE LightingEffect";
+                    Name = "Lighting Effects";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/LightingEffects=Lighting Effects\", \"$$$/dva/Plugin/Keywords/Lighting=Lighting\", \"$$$/dva/Plugin/Keywords/AmbientLight=Ambient Light\", \"$$$/dva/Plugin/Keywords/BumpLayer=Bump Layer\", \"$$$/dva/Plugin/Keywords/SurfaceLighting=Surface Lighting\", \"$$$/dva/Plugin/Keywords/StylizedLighting=Stylized Lighting\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "6b6c8c9a-951c-8ea1-4fd6-67e400000021";
+            };
+            "Luma_Key_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 32832;
+                    AEVFFlags2 = 100663296;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Keying;
+                    EffectDescription = "Keys areas based on brightness to isolate highlights or shadows.";
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Legacy Key Luma";
+                    Name = "Luma Key";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/LumaKey=Luma Key\", \"$$$/dva/Plugin/Keywords/Luma=Luma\", \"$$$/dva/Plugin/Keywords/Key=Key\", \"$$$/dva/Plugin/Keywords/LuminanceKey=Luminance Key\", \"$$$/dva/Plugin/Keywords/BrightnessKey=Brightness Key\", \"$$$/dva/Plugin/Keywords/Keying=Keying\", \"$$$/dva/Plugin/Keywords/MatteExtraction=Matte Extraction\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "0fb515f2-a422-ff04-44a5-bb130000001b";
+            };
+            "NonAdditiveDissolve_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 64;
+                    AEVFFlags2 = 637534464;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Dissolve;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Non-Additive Dissolve";
+                    Name = "Non-Additive Dissolve (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "d73b9079-a8df-2d39-99ea-aa9a00000026";
+            };
+            "OTIOProjectConverter_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                ProjectConverter =                 {
+                    CanOpen = 1;
+                    CanSave = 1;
+                    OpenDisplayName = OpenTimelineIO;
+                    OpenFileFilterString = "OpenTimelineIO (*.otio)*.otio";
+                    OpenFormatDescription = "OpenTimelineIO (*.otio)";
+                    OpenPriority = 0;
+                    OpenSupportedExtensions = "*.otio";
+                    "Plugin Factory Guid" = "2d887736-82fa-4239-9b42-9019215e470d";
+                    PrepareProject = 0;
+                    SaveDisplayName = OpenTimelineIO;
+                    SaveFileFilterString = "OpenTimelineIO (*.otio)*.otio";
+                    SaveFormatDescription = "OpenTimelineIO (*.otio)";
+                    SaveRequiresActiveSequence = 1;
+                    SaveSupportedExtensions = "*.otio";
+                };
+                TimeStampHashGuid = "520c1fa9-05ff-3472-f87b-fdc500000027";
+            };
+            "OpenEXR Premiere.bundle_6402177b-ccde-bfe7-3d72-aef8c087ab7c" =             {
+                DateHigh = 0;
+                DateLow = 1795142489;
+                DoNotCache = 1;
+                "Exporter 0" =                 {
+                    HasPipl = 0;
+                    "Plugin Factory Guid" = "d3092dcf-904a-4a97-b4ca-66aed7540d57";
+                };
+                Ignore = 0;
+                Importer =                 {
+                    HasPipl = 0;
+                    ImpAcceleratorHandler = "";
+                    ImpAddToMenu = 0;
+                    ImpAvoidAudioConform = 0;
+                    ImpCanAsync = 0;
+                    ImpCanCalcSizes = 0;
+                    ImpCanCopy = 0;
+                    ImpCanCreate = 0;
+                    ImpCanDelete = 0;
+                    ImpCanDoContinuousTime = 0;
+                    ImpCanDoSubsize = 0;
+                    ImpCanResize = 0;
+                    ImpCanSave = 0;
+                    ImpCanSetupOnDblClick = 0;
+                    ImpCanTrim = 0;
+                    ImpCanValidatePrefs = 0;
+                    ImpDesc0 = {length = 152, bytes = 0x31003800 36003600 38003100 35003500 ... 32000a00 30000a00 };
+                    ImpDrawType = 1866815570;
+                    ImpFileInfoVersion = "00000000-0000-0000-0000-000000000000";
+                    ImpHasDescription = 1;
+                    ImpHasPersistentData = 0;
+                    ImpHasSetup = 1;
+                    ImpKeepLoaded = 0;
+                    ImpNoFile = 0;
+                    ImpPriority = 10;
+                    "Plugin Factory Guid" = "ba1058cd-0007-44e4-bf1a-0ef51307b979";
+                };
+            };
+            "PlayerMediaCore_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 1;
+                Ignore = 0;
+                Player =                 {
+                    PlayFormats0 = {length = 156, bytes = 0x566f6f4d 00000000 3f3f3f3f 04000000 ... 00000000 00000000 };
+                    PlayFormats1 = {length = 156, bytes = 0x4745504d 00000000 4947504d 04000000 ... 00000000 00000000 };
+                    PlayFormats2 = {length = 156, bytes = 0x3f3f3f3f 00000000 3f3f3f3f 04000000 ... 00000000 00000000 };
+                    PlayFormats3 = {length = 156, bytes = 0x56495641 00000000 534d5844 04000000 ... 00000000 00000000 };
+                    PlayNumFormats = 4;
+                    "Plugin Factory Guid" = "c9936cb9-1979-48c8-bf22-dbe0ec323274";
+                };
+                TimeStampHashGuid = "b27f81b3-b1bb-2380-74f7-986a00000022";
+            };
+            "RadialWipe_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108928;
+                    AEVFFlags2 = 100663552;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Wipe;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Radial Wipe";
+                    Name = "Radial Wipe (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "019adee8-e75c-924f-624f-81500000001d";
+            };
+            "RegistrationFlags Guid" = "723eefcc-096c-3b57-7a96-434700000021";
+            "Replicate_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 64;
+                    AEVFFlags2 = 637534208;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Stylize;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Replicate";
+                    Name = "Replicate (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "c0f58f09-5d1c-5754-45d5-d3550000001c";
+            };
+            "SWAcceleratedRenderer_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "" =                 {
+                    "Plugin Factory Guid" = "1b5bc335-92e5-4479-bd38-d18bedec69b2";
+                };
+                DoNotCache = 1;
+                Ignore = 0;
+                TimeStampHashGuid = "f07f4257-edc4-8115-a064-ede400000028";
+            };
+            "Split_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 637534208;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Slide;
+                    EntryPoint = EffectMainExtra;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Split";
+                    Name = "Split (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "2b0c6565-5f76-51ce-d303-dbf700000018";
+            };
+            "TransmitDesktopAudio_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "73c73a5d-0aeb-8d1a-c5b7-66b000000027";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "TransmitFullScreen_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "bee76ddb-cebb-367f-0f4f-27a000000025";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "TransmitHeadsUpDisplay_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "28ecd380-35d8-030e-43ed-196a00000029";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "TransmitSRT_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "73499321-caaf-ea28-5894-a3830000001e";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "TransmitScopes_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "bc54f449-ad1f-5906-7b24-c10100000021";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "TransmitTest_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "ed470436-d8b8-4115-6648-d9ee0000001f";
+                Transmit =                 {
+                    "Plugin Factory Guid" = "6475d4e4-2ec3-4908-8665-df8e83b2ba4e";
+                };
+            };
+            "VRChromaLeaks_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Chroma Leaks";
+                    Name = "VR Chroma Leaks";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrChromaLeaks=Vr Chroma Leaks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Chroma=Chroma\", \"$$$/dva/Plugin/Keywords/Leaks=Leaks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Chroma Leaks";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Chroma Leaks";
+                    Name = "VR Chroma Leaks";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrChromaLeaks=Vr Chroma Leaks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Chroma=Chroma\", \"$$$/dva/Plugin/Keywords/Leaks=Leaks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "1568407b-4887-ee1f-119f-7ef800000020";
+            };
+            "VRGradientWipe_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Reveals the next scene with a wipe-based transition.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Gradient Wipe";
+                    Name = "VR Gradient Wipe";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrGradientWipe=Vr Gradient Wipe\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Gradient=Gradient\", \"$$$/dva/Plugin/Keywords/Wipe=Wipe\", \"$$$/dva/Plugin/Keywords/360=360\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Reveals the next scene with a wipe-based transition.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Gradient Wipe";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Gradient Wipe";
+                    Name = "VR Gradient Wipe";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrGradientWipe=Vr Gradient Wipe\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Gradient=Gradient\", \"$$$/dva/Plugin/Keywords/Wipe=Wipe\", \"$$$/dva/Plugin/Keywords/360=360\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "fbb5ae3c-3de4-8998-8355-6e6f00000021";
+            };
+            "VRIrisWipe_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Reveals the next scene with a wipe-based transition.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Iris Wipe";
+                    Name = "VR Iris Wipe";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrIrisWipe=Vr Iris Wipe\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Iris=Iris\", \"$$$/dva/Plugin/Keywords/Wipe=Wipe\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Reveals the next scene with a wipe-based transition.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Iris Wipe";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Iris Wipe";
+                    Name = "VR Iris Wipe";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrIrisWipe=Vr Iris Wipe\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Iris=Iris\", \"$$$/dva/Plugin/Keywords/Wipe=Wipe\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "65187d4a-ce5c-0d64-44e4-f4370000001d";
+            };
+            "VRLightLeaks_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Adds a light-based effect to brighten highlights or create visual emphasis.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Light Leaks";
+                    Name = "VR Light Leaks";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrLightLeaks=Vr Light Leaks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Light=Light\", \"$$$/dva/Plugin/Keywords/Leaks=Leaks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Adds a light-based effect to brighten highlights or create visual emphasis.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Light Leaks";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Light Leaks";
+                    Name = "VR Light Leaks";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrLightLeaks=Vr Light Leaks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Light=Light\", \"$$$/dva/Plugin/Keywords/Leaks=Leaks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "87b310b3-a910-5547-2818-4dcf0000001f";
+            };
+            "VRLightRays_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Adds a light-based effect to brighten highlights or create visual emphasis.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Rays";
+                    Name = "VR Light Rays";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrLightRays=Vr Light Rays\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Light=Light\", \"$$$/dva/Plugin/Keywords/Rays=Rays\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Adds a light-based effect to brighten highlights or create visual emphasis.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Rays";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Rays";
+                    Name = "VR Light Rays";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrLightRays=Vr Light Rays\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Light=Light\", \"$$$/dva/Plugin/Keywords/Rays=Rays\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "da1761f8-de4c-53d2-529c-29740000001e";
+            };
+            "VRMobius_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Mobius Zoom";
+                    Name = "VR Mobius Zoom";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrMobiusZoom=Vr Mobius Zoom\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Mobius=Mobius\", \"$$$/dva/Plugin/Keywords/Zoom=Zoom\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Mobius Zoom";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Mobius Zoom";
+                    Name = "VR Mobius Zoom";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrMobiusZoom=Vr Mobius Zoom\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Mobius=Mobius\", \"$$$/dva/Plugin/Keywords/Zoom=Zoom\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "98741b3d-d90d-0d3d-7198-f3920000001b";
+            };
+            "VRProjection_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108928;
+                    AEVFFlags2 = 0;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Maps immersive footage using projection controls for 360\U00b0 playback.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE VR Projection";
+                    Name = "VR Projection";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrProjection=Vr Projection\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Projection=Projection\", \"$$$/dva/Plugin/Keywords/360Projection=360 Projection\", \"$$$/dva/Plugin/Keywords/ImmersiveProjection=Immersive Projection\", \"$$$/dva/Plugin/Keywords/SphereProjection=Sphere Projection\", \"$$$/dva/Plugin/Keywords/VrWrap=Vr Wrap\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "9848db12-9960-09f6-308c-effd0000001f";
+            };
+            "VRRandomBlocks_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Random Blocks";
+                    Name = "VR Random Blocks";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrRandomBlocks=Vr Random Blocks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Random=Random\", \"$$$/dva/Plugin/Keywords/Blocks=Blocks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Applies an immersive 360\U00b0 effect designed for VR footage.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Random Blocks";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Random Blocks";
+                    Name = "VR Random Blocks";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrRandomBlocks=Vr Random Blocks\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Random=Random\", \"$$$/dva/Plugin/Keywords/Blocks=Blocks\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "d7158a37-3916-db8a-e8a9-2b1d00000021";
+            };
+            "VRSphericalBlur_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 67108932;
+                    AEVFFlags2 = 384;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = "Immersive Video";
+                    EffectDescription = "Softens detail with a smooth blur for a softer, less defined image.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Radial Blur";
+                    Name = "VR Spherical Blur";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrSphericalBlur=Vr Spherical Blur\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Spherical=Spherical\", \"$$$/dva/Plugin/Keywords/Blur=Blur\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                "GPUVideoFilter.0" =                 {
+                    Category = "Immersive Video";
+                    EffectDescription = "Softens detail with a smooth blur for a softer, less defined image.";
+                    EntryPoint = EffectMain;
+                    "GPUVideoFilter.Index" = 0;
+                    "GPUVideoFilter.InterfaceVersion" = 2;
+                    "GPUVideoFilter.MatchName" = "AE.Mettle SkyBox Radial Blur";
+                    HasPipl = 1;
+                    Kind = 1699105620;
+                    MatchName = "AE.Mettle SkyBox Radial Blur";
+                    Name = "VR Spherical Blur";
+                    "Plugin Factory Guid" = "624e610b-0372-4082-b625-73865c15932b";
+                    ReservedInfo = 8;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VrSphericalBlur=Vr Spherical Blur\", \"$$$/dva/Plugin/Keywords/Vr=Vr\", \"$$$/dva/Plugin/Keywords/Spherical=Spherical\", \"$$$/dva/Plugin/Keywords/Blur=Blur\", \"$$$/dva/Plugin/Keywords/360=360\", \"$$$/dva/Plugin/Keywords/Stereoscopic=Stereoscopic\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    Version = 2;
+                };
+                Ignore = 0;
+                TimeStampHashGuid = "20c43bb8-1e3e-6ce6-f31a-92e000000022";
+            };
+            Version = 53;
+            "VerticalFlip_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 64;
+                    AEVFFlags2 = 1207959552;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Transform;
+                    EffectDescription = "Flips the image top to bottom.";
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Vertical Flip";
+                    Name = "Vertical Flip";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 0;
+                    SearchKeywords = "{\"internal\": [\"$$$/dva/Plugin/Keywords/VerticalFlip=Vertical Flip\", \"$$$/dva/Plugin/Keywords/Vertical=Vertical\", \"$$$/dva/Plugin/Keywords/Flip=Flip\", \"$$$/dva/Plugin/Keywords/FlipVertical=Flip Vertical\", \"$$$/dva/Plugin/Keywords/MirrorFlip=Mirror Flip\", \"$$$/dva/Plugin/Keywords/UpDownFlip=Up Down Flip\", \"$$$/dva/Plugin/Keywords/InvertVertical=Invert Vertical\"]}";
+                    SpecVersion = 1900557;
+                    SupportURL = "https://www.adobe.com/go/AE-updates";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 0;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "f2fcd728-1139-f4a0-c05c-1de10000001f";
+            };
+            "Whip_00f48907-5c13-bfaa-3f5b-d4f4b7658605" =             {
+                "AfterEffects Video Filter.0" =                 {
+                    AEVFFlags = 68;
+                    AEVFFlags2 = 256;
+                    "AEVideoFilterModule.Index" = 0;
+                    Category = Slide;
+                    EntryPoint = EffectMain;
+                    HasPipl = 1;
+                    IsSourceSettingsEffect = 0;
+                    Kind = 1699105620;
+                    MatchName = "AE.ADBE Whip";
+                    Name = "Whip (Legacy)";
+                    "Plugin Factory Guid" = "9ee18075-33c9-482a-b1a3-f2ab007a5a07";
+                    ReservedInfo = 8;
+                    SpecVersion = 1900557;
+                    SupportURL = "";
+                    TransitionEndParam = 0;
+                    TransitionInputParam = 1;
+                    TransitionStartParam = 0;
+                    Version = 2;
+                };
+                DoNotCache = 0;
+                Ignore = 0;
+                TimeStampHashGuid = "bae95093-8a33-d53d-4f54-524400000017";
+            };
+        };
+    };
+    RecoveryOpenProjectInfos = "";
+    SessionDuration = 32;
+}

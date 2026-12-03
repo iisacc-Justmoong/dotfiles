@@ -2,43 +2,45 @@
     SKDUserDefaultsRoot =     {
         SKDUserDefaultsMap =         {
             default =             {
-                metricsLastFetchDate = "2026-11-18 17:50:02 +0000";
+                metricsLastFetchDate = "2026-12-02 17:46:09 +0000";
                 metricsWriting = 0;
-                timestamp = "816717003.145357";
+                timestamp = "817926370.577657";
                 versionNumber = 1;
             };
             "pipeline:Embedding" =             {
                 awaitingRedonationBundles =                 (
-                    "com.apple.CalendarUI",
-                    "com.apple.reminders",
+                    "com.apple.Safari",
                     "com.culturedcode.ThingsMac",
                     "com.google.GeminiMacOS",
-                    "com.apple.spotlight",
-                    "com.apple.appplaceholdersyncd",
-                    "com.apple.helpviewer",
-                    "com.apple.findmy",
-                    "com.apple.Safari",
-                    "com.apple.mobilephone",
+                    "com.google.drivefs",
                     "com.apple.MobileSMS",
+                    "com.apple.appplaceholdersyncd",
                     "com.apple.spotlight.events",
-                    "com.gingerlabs.Notability",
+                    "com.apple.helpviewer",
+                    "com.apple.mobilephone",
+                    "com.apple.spotlight",
+                    "com.apple.reminders",
+                    "com.apple.CalendarUI",
                     "com.apple.systempreferences",
                     "com.apple.Notes",
-                    "com.google.drivefs",
+                    "com.apple.AppStore",
+                    "com.apple.findmy",
+                    "com.apple.games",
                     "com.apple.shortcuts",
-                    "com.apple.AppStore"
+                    "com.gingerlabs.Notability"
                 );
-                completedProcessingNoResultCount = 2788996;
+                completedProcessingNoResultCount = 5011850;
                 enabledDate = "2026-06-10 00:32:44 +0000";
-                errorProcessingCount = 71;
+                errorProcessingCount = 72;
                 "itemsAwaitingRedonation_com.apple.AppStore" = 0;
                 "itemsAwaitingRedonation_com.apple.CalendarUI" = 0;
                 "itemsAwaitingRedonation_com.apple.MobileSMS" = 0;
-                "itemsAwaitingRedonation_com.apple.Notes" = 0;
+                "itemsAwaitingRedonation_com.apple.Notes" = 2;
                 "itemsAwaitingRedonation_com.apple.Safari" = 0;
                 "itemsAwaitingRedonation_com.apple.appplaceholdersyncd" = 0;
                 "itemsAwaitingRedonation_com.apple.findmy" = 0;
-                "itemsAwaitingRedonation_com.apple.helpviewer" = 0;
+                "itemsAwaitingRedonation_com.apple.games" = 0;
+                "itemsAwaitingRedonation_com.apple.helpviewer" = 5320;
                 "itemsAwaitingRedonation_com.apple.mobilephone" = 0;
                 "itemsAwaitingRedonation_com.apple.reminders" = 0;
                 "itemsAwaitingRedonation_com.apple.shortcuts" = 0;
@@ -49,44 +51,44 @@
                 "itemsAwaitingRedonation_com.gingerlabs.Notability" = 0;
                 "itemsAwaitingRedonation_com.google.GeminiMacOS" = 0;
                 "itemsAwaitingRedonation_com.google.drivefs" = 0;
-                itemsInstantProcessed = 34635;
+                itemsInstantProcessed = 37537;
                 itemsInstantUnprocessed = 20798;
                 "journalCookie_1" = "E21662D5-FE41-4ECE-8726-C8FD904B1470";
                 "journalCookie_2" = "8DD2DFEA-ED87-4D04-A1FD-337A657D971D";
                 "journalCookie_3" = "BB7402CE-E93A-43D5-91E5-F45D6E2F8CC7";
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 1765;
-                lastMetricsFetchCompletedProcessingNoResultCount = 2788877;
-                lastMetricsFetchErrorProcessingCount = 71;
+                lastMetricsFetchCompletedProcessingNoResultCount = 5011849;
+                lastMetricsFetchErrorProcessingCount = 72;
                 lastMetricsFetchJournalsPurged = 1765;
-                lastMetricsFetchProcessedRedonationsRequested = 17133;
-                lastMetricsFetchRedonationsRequested = 198088;
-                "lastMetricsFetchSerialNumber_1" = 1969;
-                "lastMetricsFetchSerialNumber_2" = 1968;
-                "lastMetricsFetchSerialNumber_3" = 960359;
-                "lastMetricsFetchSerialNumber_5" = 251933;
-                lastMetricsItemsInstantProcessed = 34516;
+                lastMetricsFetchProcessedRedonationsRequested = 17145;
+                lastMetricsFetchRedonationsRequested = 203926;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164299;
+                "lastMetricsFetchSerialNumber_5" = 778476;
+                lastMetricsItemsInstantProcessed = 37536;
                 lastMetricsItemsInstantUnprocessed = 20798;
-                lastMetricsTimeSpentProcessing = 57185;
+                lastMetricsTimeSpentProcessing = 197982;
                 loggingVersion = "3-10";
-                "prioritySerialNumber_1" = 1969;
-                "prioritySerialNumber_2" = 1968;
-                "prioritySerialNumber_3" = 960369;
-                "prioritySerialNumber_5" = 251974;
-                processedRedonationsRequested = 17133;
-                redonationsRequested = 198088;
-                "serialNumber_1" = 1969;
-                "serialNumber_2" = 1968;
-                "serialNumber_3" = 960359;
-                "serialNumber_5" = 251933;
-                timeSpentProcessing = 57197;
-                timestamp = "816717598.532676";
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164430;
+                "prioritySerialNumber_5" = 2347876;
+                processedRedonationsRequested = 17145;
+                redonationsRequested = 203926;
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164299;
+                "serialNumber_5" = 778476;
+                timeSpentProcessing = 197982;
+                timestamp = "817927003.367699";
             };
             "pipeline:FullEmbedding" =             {
                 awaitingRedonationBundles =                 (
-                    "com.apple.CloudDocs.iCloudDriveFileProvider",
                     "com.apple.CloudDocs.iCloudDriveFileProviderManaged",
-                    "com.apple.FileProvider.LocalStorage"
+                    "com.apple.FileProvider.LocalStorage",
+                    "com.apple.CloudDocs.iCloudDriveFileProvider"
                 );
                 enabledDate = "2026-06-10 00:32:44 +0000";
                 "itemsAwaitingRedonation_com.apple.CloudDocs.iCloudDriveFileProvider" = 0;
@@ -98,31 +100,31 @@
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 1554;
                 lastMetricsFetchJournalsPurged = 1554;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
-                lastMetricsTimeSpentProcessing = 5566;
+                "lastMetricsFetchSerialNumber_1" = 2353;
+                "lastMetricsFetchSerialNumber_2" = 2352;
+                "lastMetricsFetchSerialNumber_3" = 1094584;
+                "lastMetricsFetchSerialNumber_5" = 1667481;
+                lastMetricsTimeSpentProcessing = 13645;
                 loggingVersion = "3-10";
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timeSpentProcessing = 5566;
-                timestamp = "816717598.344211";
+                "prioritySerialNumber_1" = 2353;
+                "prioritySerialNumber_2" = 2352;
+                "prioritySerialNumber_3" = 1094584;
+                "prioritySerialNumber_5" = 1667481;
+                "serialNumber_1" = 2353;
+                "serialNumber_2" = 2352;
+                "serialNumber_3" = 1094584;
+                "serialNumber_5" = 1667481;
+                timeSpentProcessing = 13645;
+                timestamp = "817927003.562984";
             };
             "pipeline:GLPEmbedding" =             {
                 awaitingRedonationBundles =                 (
+                    ArchetypeWritingAssistantProfiles,
+                    SiriTranscriptTurn,
+                    "AppIntentsIndexedEntity:com.apple.contactsd",
                     SiriTranscriptConversation,
                     "AppIntentsIndexedEntity:com.apple.mail",
-                    "MailImportedAttachment:com.apple.mail",
-                    SiriTranscriptTurn,
-                    ArchetypeWritingAssistantProfiles,
-                    "AppIntentsIndexedEntity:com.apple.contactsd"
+                    "MailImportedAttachment:com.apple.mail"
                 );
                 enabledDate = "2026-06-10 00:32:34 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.contactsd" = 0;
@@ -132,21 +134,21 @@
                 "itemsAwaitingRedonation_SiriTranscriptConversation" = 0;
                 "itemsAwaitingRedonation_SiriTranscriptTurn" = 0;
                 loggingVersion = 655362;
-                timestamp = "816717598.30777";
+                timestamp = "817927003.655489";
             };
             "pipeline:GLPIndexing" =             {
                 awaitingRedonationBundles =                 (
-                    TextUnderstandingDeliveryTracking,
-                    TextUnderstandingFlight,
-                    "MailImportedAttachment:com.apple.mail",
                     SiriTranscriptTurn,
-                    TextUnderstandingHotelReservation,
+                    TextUnderstandingRestaurantReservation,
                     TextUnderstandingEvent,
-                    "AppIntentsIndexedEntity:com.apple.mail",
-                    SiriTranscriptConversation,
-                    "AppIntentsIndexedEntity:com.apple.contactsd",
                     ArchetypeWritingAssistantProfiles,
-                    TextUnderstandingRestaurantReservation
+                    TextUnderstandingDeliveryTracking,
+                    TextUnderstandingHotelReservation,
+                    TextUnderstandingFlight,
+                    "AppIntentsIndexedEntity:com.apple.contactsd",
+                    "MailImportedAttachment:com.apple.mail",
+                    "AppIntentsIndexedEntity:com.apple.mail",
+                    SiriTranscriptConversation
                 );
                 enabledDate = "2026-06-10 00:32:34 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.contactsd" = 0;
@@ -161,7 +163,7 @@
                 "itemsAwaitingRedonation_TextUnderstandingHotelReservation" = 0;
                 "itemsAwaitingRedonation_TextUnderstandingRestaurantReservation" = 0;
                 loggingVersion = 2;
-                timestamp = "816717598.417928";
+                timestamp = "817927003.8828059";
             };
             "pipeline:GLPMailAttachments" =             {
                 awaitingRedonationBundles =                 (
@@ -170,23 +172,23 @@
                 enabledDate = "2026-06-10 00:32:34 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.mail" = 0;
                 loggingVersion = 655362;
-                timestamp = "816717598.423439";
+                timestamp = "817927003.4506069";
             };
             "pipeline:Keyphrase" =             {
                 awaitingRedonationBundles =                 (
-                    "com.apple.MobileSMS",
-                    "com.apple.Safari",
-                    "com.apple.helpviewer",
-                    "com.apple.tips",
+                    "com.apple.Notes",
                     "com.apple.usernotificationsd",
-                    "com.apple.Notes"
+                    "com.apple.helpviewer",
+                    "com.apple.Safari",
+                    "com.apple.tips",
+                    "com.apple.MobileSMS"
                 );
-                completedProcessingNoResultCount = 735879;
+                completedProcessingNoResultCount = 774471;
                 enabledDate = "2026-03-26 11:54:18 +0000";
                 "itemsAwaitingRedonation_com.apple.MobileSMS" = 0;
-                "itemsAwaitingRedonation_com.apple.Notes" = 0;
+                "itemsAwaitingRedonation_com.apple.Notes" = 2;
                 "itemsAwaitingRedonation_com.apple.Safari" = 0;
-                "itemsAwaitingRedonation_com.apple.helpviewer" = 0;
+                "itemsAwaitingRedonation_com.apple.helpviewer" = 5320;
                 "itemsAwaitingRedonation_com.apple.tips" = 0;
                 "itemsAwaitingRedonation_com.apple.usernotificationsd" = 0;
                 "journalCookie_1" = "E21662D5-FE41-4ECE-8726-C8FD904B1470";
@@ -194,35 +196,35 @@
                 "journalCookie_3" = "BB7402CE-E93A-43D5-91E5-F45D6E2F8CC7";
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 3943;
-                lastMetricsFetchCompletedProcessingNoResultCount = 735879;
+                lastMetricsFetchCompletedProcessingNoResultCount = 774471;
                 lastMetricsFetchJournalsPurged = 3943;
                 lastMetricsFetchProcessedRedonationsRequested = 58917;
-                lastMetricsFetchRedonationsRequested = 785400;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
-                lastMetricsTimeSpentProcessing = 42292;
+                lastMetricsFetchRedonationsRequested = 791243;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164299;
+                "lastMetricsFetchSerialNumber_5" = 2345583;
+                lastMetricsTimeSpentProcessing = 51534;
                 loggingVersion = 13;
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164299;
+                "prioritySerialNumber_5" = 2345583;
                 processedRedonationsRequested = 58917;
-                redonationsRequested = 785400;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timeSpentProcessing = 42292;
-                timestamp = "816717598.328303";
+                redonationsRequested = 791243;
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164299;
+                "serialNumber_5" = 2345583;
+                timeSpentProcessing = 51534;
+                timestamp = "817927003.749758";
             };
             "pipeline:LSSR5CarkeydataBackground" =             {
                 awaitingRedonationBundles =                 (
                     "com.apple.mobilemail",
-                    "AppIntentsIndexedEntity:com.apple.mail",
                     "com.apple.MobileSMS",
-                    "com.apple.email.SearchIndexer"
+                    "com.apple.email.SearchIndexer",
+                    "AppIntentsIndexedEntity:com.apple.mail"
                 );
                 enabledDate = "2026-06-10 00:32:34 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.mail" = 0;
@@ -235,27 +237,27 @@
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 1589;
                 lastMetricsFetchJournalsPurged = 1589;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164289;
+                "lastMetricsFetchSerialNumber_5" = 2345557;
                 loggingVersion = NA;
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timestamp = "816717598.4466881";
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164289;
+                "prioritySerialNumber_5" = 2345557;
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164289;
+                "serialNumber_5" = 2345557;
+                timestamp = "817927003.9238991";
             };
             "pipeline:LSSR5EventsandordersBackground" =             {
                 awaitingRedonationBundles =                 (
-                    "com.apple.CalendarUI",
-                    "AppIntentsIndexedEntity:com.apple.contactsd",
                     "AppIntentsIndexedEntity:com.apple.mail",
-                    "com.apple.MobileSMS"
+                    "com.apple.MobileSMS",
+                    "AppIntentsIndexedEntity:com.apple.contactsd",
+                    "com.apple.CalendarUI"
                 );
                 enabledDate = "2026-03-26 11:54:18 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.contactsd" = 0;
@@ -268,27 +270,27 @@
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 4143;
                 lastMetricsFetchJournalsPurged = 4143;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164289;
+                "lastMetricsFetchSerialNumber_5" = 2345507;
                 loggingVersion = NA;
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timestamp = "816717598.547467";
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164289;
+                "prioritySerialNumber_5" = 2345507;
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164289;
+                "serialNumber_5" = 2345507;
+                timestamp = "817927003.437344";
             };
             "pipeline:LSSR5EventsandordersUrgent" =             {
                 awaitingRedonationBundles =                 (
-                    "com.apple.mobilemail",
                     "com.apple.FaceTime",
-                    "com.apple.mobilephone",
-                    "AppIntentsIndexedEntity:com.apple.mail"
+                    "com.apple.mobilemail",
+                    "AppIntentsIndexedEntity:com.apple.mail",
+                    "com.apple.mobilephone"
                 );
                 enabledDate = "2026-03-26 11:54:18 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.mail" = 0;
@@ -301,24 +303,24 @@
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 4593;
                 lastMetricsFetchJournalsPurged = 4593;
-                "lastMetricsFetchSerialNumber_3" = 962428;
+                "lastMetricsFetchSerialNumber_3" = 1167512;
                 loggingVersion = NA;
-                "prioritySerialNumber_1" = 2026;
-                "prioritySerialNumber_2" = 2025;
-                "prioritySerialNumber_3" = 963446;
-                "prioritySerialNumber_5" = 312492;
-                "serialNumber_3" = 963401;
-                timestamp = "816794360.41759";
+                "prioritySerialNumber_1" = 2466;
+                "prioritySerialNumber_2" = 2465;
+                "prioritySerialNumber_3" = 1172181;
+                "prioritySerialNumber_5" = 2433984;
+                "serialNumber_3" = 1169576;
+                timestamp = "817949503.315817";
             };
             "pipeline:LSSR5IdentificationdocumentsBackground" =             {
                 awaitingRedonationBundles =                 (
+                    "com.apple.MobileSMS",
+                    "com.apple.FileProvider.LocalStorage",
+                    "com.apple.CloudDocs.iCloudDriveFileProvider",
                     "AppIntentsIndexedEntity:com.apple.mail",
                     "com.apple.mobilenotes",
-                    "com.apple.MobileSMS",
                     "com.apple.email.SearchIndexer",
-                    "com.apple.FileProvider.LocalStorage",
-                    "com.apple.mobilemail",
-                    "com.apple.CloudDocs.iCloudDriveFileProvider"
+                    "com.apple.mobilemail"
                 );
                 enabledDate = "2026-03-26 11:54:18 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.mail" = 0;
@@ -336,28 +338,28 @@
                 lastMetricsFetchJournalsPurged = 4057;
                 lastMetricsFetchProcessedRedonationsRequested = 14;
                 lastMetricsFetchRedonationsRequested = 104;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164493;
+                "lastMetricsFetchSerialNumber_5" = 2346826;
                 loggingVersion = NA;
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164493;
+                "prioritySerialNumber_5" = 2346826;
                 processedRedonationsRequested = 14;
                 redonationsRequested = 104;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timestamp = "816717598.589226";
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164493;
+                "serialNumber_5" = 2346826;
+                timestamp = "817927003.538476";
             };
             "pipeline:LSSR5SmartrepliesBackground" =             {
                 awaitingRedonationBundles =                 (
+                    "com.apple.MobileSMS",
                     "AppIntentsIndexedEntity:com.apple.mail",
-                    "com.apple.mobilemail",
-                    "com.apple.MobileSMS"
+                    "com.apple.mobilemail"
                 );
                 enabledDate = "2026-06-10 00:32:26 +0000";
                 "itemsAwaitingRedonation_AppIntentsIndexedEntity:com.apple.mail" = 0;
@@ -369,20 +371,20 @@
                 "journalCookie_5" = "4D442224-F2FA-4AAE-9860-3A3301B02293";
                 journalsPurged = 1795;
                 lastMetricsFetchJournalsPurged = 1795;
-                "lastMetricsFetchSerialNumber_1" = 2001;
-                "lastMetricsFetchSerialNumber_2" = 2000;
-                "lastMetricsFetchSerialNumber_3" = 960364;
-                "lastMetricsFetchSerialNumber_5" = 251969;
+                "lastMetricsFetchSerialNumber_1" = 2462;
+                "lastMetricsFetchSerialNumber_2" = 2461;
+                "lastMetricsFetchSerialNumber_3" = 1164299;
+                "lastMetricsFetchSerialNumber_5" = 2345583;
                 loggingVersion = NA;
-                "prioritySerialNumber_1" = 2001;
-                "prioritySerialNumber_2" = 2000;
-                "prioritySerialNumber_3" = 960364;
-                "prioritySerialNumber_5" = 251969;
-                "serialNumber_1" = 2001;
-                "serialNumber_2" = 2000;
-                "serialNumber_3" = 960364;
-                "serialNumber_5" = 251969;
-                timestamp = "816717598.559815";
+                "prioritySerialNumber_1" = 2462;
+                "prioritySerialNumber_2" = 2461;
+                "prioritySerialNumber_3" = 1164299;
+                "prioritySerialNumber_5" = 2345583;
+                "serialNumber_1" = 2462;
+                "serialNumber_2" = 2461;
+                "serialNumber_3" = 1164299;
+                "serialNumber_5" = 2345583;
+                timestamp = "817927003.598263";
             };
             "pipeline:Migration" =             {
                 awaitingRedonationBundles =                 (
@@ -400,24 +402,24 @@
                 lastMetricsFetchJournalsPurged = 655;
                 lastMetricsFetchProcessedRedonationsRequested = 130098;
                 lastMetricsFetchRedonationsRequested = 179064;
-                "lastMetricsFetchSerialNumber_1" = 2015;
-                "lastMetricsFetchSerialNumber_2" = 2014;
-                "lastMetricsFetchSerialNumber_3" = 962432;
-                "lastMetricsFetchSerialNumber_5" = 254753;
-                lastMetricsTimeSpentProcessing = 42368;
+                "lastMetricsFetchSerialNumber_1" = 2466;
+                "lastMetricsFetchSerialNumber_2" = 2465;
+                "lastMetricsFetchSerialNumber_3" = 1168896;
+                "lastMetricsFetchSerialNumber_5" = 2395028;
+                lastMetricsTimeSpentProcessing = 89939;
                 loggingVersion = 2;
-                "prioritySerialNumber_1" = 2026;
-                "prioritySerialNumber_2" = 2025;
-                "prioritySerialNumber_3" = 963406;
-                "prioritySerialNumber_5" = 312489;
+                "prioritySerialNumber_1" = 2466;
+                "prioritySerialNumber_2" = 2465;
+                "prioritySerialNumber_3" = 1172181;
+                "prioritySerialNumber_5" = 2434089;
                 processedRedonationsRequested = 130098;
                 redonationsRequested = 179064;
-                "serialNumber_1" = 2026;
-                "serialNumber_2" = 2025;
-                "serialNumber_3" = 963406;
-                "serialNumber_5" = 312489;
-                timeSpentProcessing = 43600;
-                timestamp = "816794374.283975";
+                "serialNumber_1" = 2466;
+                "serialNumber_2" = 2465;
+                "serialNumber_3" = 1172181;
+                "serialNumber_5" = 2434089;
+                timeSpentProcessing = 91139;
+                timestamp = "817949595.376804";
             };
             "pipeline:Unattributed" =             {
                 awaitingRedonationBundles =                 (

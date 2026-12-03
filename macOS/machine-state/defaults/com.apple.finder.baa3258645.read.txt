@@ -174,10 +174,10 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{805, 309}, {920, 755}}";
+            WindowBounds = "{{735, 229}, {920, 755}}";
         };
     };
-    CopyProgressWindowLocation = "{930, 246}";
+    CopyProgressWindowLocation = "{3395, 704}";
     DataSeparatedDisplayNameCache = "";
     DesktopViewSettings =     {
         IconViewSettings =         {
@@ -198,7 +198,7 @@
         };
     };
     DownloadsFolderListViewSettingsVersion = 1;
-    EmptyTrashProgressWindowLocation = "{901, 217}";
+    EmptyTrashProgressWindowLocation = "{1042, 128}";
     "FK_AppCentricShowSidebar" = 1;
     "FK_ArrangeBy" = None;
     "FK_DefaultIconViewSettings" =     {
@@ -224,7 +224,7 @@
                 ascending = 1;
                 identifier = name;
                 visible = 1;
-                width = 245;
+                width = 266;
             },
                         {
                 ascending = 0;
@@ -652,40 +652,40 @@
     FXQuickActionsConfigUpgradeLevel = 3;
     FXRecentFolders =     (
                 {
-            "file-bookmark" = {length = 524, bytes = 0x626f6f6b 0c020000 00000510 40000000 ... 04000000 00000000 };
-            name = Applications;
+            "file-bookmark" = {length = 636, bytes = 0x626f6f6b 7c020000 00000510 40000000 ... 04000000 00000000 };
+            name = ymy;
         },
                 {
-            "file-bookmark" = {length = 1144, bytes = 0x626f6f6b 78040000 00000510 40000000 ... 04000000 00000000 };
-            name = resources;
+            "file-bookmark" = {length = 1072, bytes = 0x626f6f6b 30040000 00000510 40000000 ... 04000000 00000000 };
+            name = "2026-12-02-1504-camera-never-rolls";
         },
                 {
-            "file-bookmark" = {length = 1096, bytes = 0x626f6f6b 48040000 00000510 40000000 ... 04000000 00000000 };
-            name = "iisacc.com-original";
+            "file-bookmark" = {length = 1076, bytes = 0x626f6f6b 34040000 00000510 40000000 ... 04000000 00000000 };
+            name = "2026-12-02-1003-biz-congregation-drop";
         },
                 {
-            "file-bookmark" = {length = 1040, bytes = 0x626f6f6b 10040000 00000510 40000000 ... 04000000 00000000 };
-            name = ".Deprecated";
-        },
-                {
-            "file-bookmark" = {length = 992, bytes = 0x626f6f6b e0030000 00000510 40000000 ... 04000000 00000000 };
-            name = Service;
-        },
-                {
-            "file-bookmark" = {length = 680, bytes = 0x626f6f6b a8020000 00000510 40000000 ... 04000000 00000000 };
-            name = Downloads;
-        },
-                {
-            "file-bookmark" = {length = 1036, bytes = 0x626f6f6b 0c040000 00000510 40000000 ... 04000000 00000000 };
+            "file-bookmark" = {length = 1000, bytes = 0x626f6f6b e8030000 00000510 40000000 ... 04000000 00000000 };
             name = Social;
         },
                 {
-            "file-bookmark" = {length = 1104, bytes = 0x626f6f6b 50040000 00000510 40000000 ... 04000000 00000000 };
-            name = "2026-11-19-1001-biz-paint-engine";
+            "file-bookmark" = {length = 956, bytes = 0x626f6f6b bc030000 00000510 40000000 ... 04000000 00000000 };
+            name = Asset;
         },
                 {
-            "file-bookmark" = {length = 992, bytes = 0x626f6f6b e0030000 00000510 40000000 ... 04000000 00000000 };
-            name = Assets;
+            "file-bookmark" = {length = 964, bytes = 0x626f6f6b c4030000 00000510 40000000 ... a4000000 00000000 };
+            name = Workspace;
+        },
+                {
+            "file-bookmark" = {length = 1184, bytes = 0x626f6f6b a0040000 00000510 40000000 ... 04000000 00000000 };
+            name = vm;
+        },
+                {
+            "file-bookmark" = {length = 1196, bytes = 0x626f6f6b ac040000 00000510 40000000 ... 04000000 00000000 };
+            name = "install-media";
+        },
+                {
+            "file-bookmark" = {length = 1224, bytes = 0x626f6f6b c8040000 00000510 40000000 ... 04000000 00000000 };
+            name = i;
         }
     );
     FXSidebarUpgradedToSixteen = 1;
@@ -707,13 +707,13 @@
         Gray
     );
     FontSizeCategory = Custom;
-    GoToField = "/Users/ymy/Documents/job-applications/Muyeong_Yun_Resume_EN.pdf";
+    GoToField = "/Volumes/Workspace/Product/.iisacc_Justmoong/Daymark/resources/tests/daymark-live.oMYGeqtS/input.ics";
     GoToFieldHistory =     (
-        "/Users/ymy/Documents/job-applications/Muyeong_Yun_Resume_EN.pdf",
-        "/Users/ymy/Library/Application Support/iisacc/Congregation/undo-verification-20261111/white-canvas.png",
-        "/Volumes/Society",
-        "/Volumes/Storage/Workspace/SDK/iiPaintEngine/resources/photoshop-brush-reference-20261105",
-        "/Users/ymy/Library/Application Support/Codex Removal Recovery/figcraft-openpencil-20261028T113516Z-675648/files/usr/local/bin"
+        "/Volumes/Workspace/Product/.iisacc_Justmoong/Daymark/resources/tests/daymark-live.oMYGeqtS/input.ics",
+        "/Volumes/Workspace/Product/.iisacc_Justmoong/Daymark/resources/tests/daymark-gui-final.EzMkg8",
+        "/Applications",
+        "/Applications/Utilities",
+        "/Volumes/Workspace/Product/.iisacc_Justmoong/Alright/build/appstore/Alright-0.6.3-11-macOS-AppStore.pkg"
     );
     ICloudViewSettings =     {
         ExtendedListViewSettingsV2 =         {
@@ -906,7 +906,7 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{-1570, 257}, {920, 755}}";
+            WindowBounds = "{{2568, 8}, {948, 1034}}";
         };
     };
     LastTrashState = 1;
@@ -940,7 +940,7 @@
         );
         "TB Display Mode" = 2;
         "TB Icon Size Mode" = 1;
-        "TB Is Shown" = 0;
+        "TB Is Shown" = 1;
         "TB Item Identifiers" =         (
             "com.apple.finder.BACK",
             "com.apple.finder.SWCH",
@@ -955,7 +955,7 @@
         );
         "TB Size Mode" = 1;
     };
-    "NSWindow Frame GoToSheet" = "1344 691 460 183 0 0 2560 1410 ";
+    "NSWindow Frame GoToSheet" = "2812 757 460 183 2560 0 1920 1050 ";
     "NSWindow Frame GoToWindow" = "1050 936 460 183 0 0 2560 1410 ";
     NetworkViewSettings =     {
         CustomViewStyleVersion = 1;
@@ -1129,7 +1129,7 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{924, 188}, {920, 755}}";
+            WindowBounds = "{{735, 229}, {920, 755}}";
         };
     };
     NewWindowTarget = PfLo;
@@ -1305,21 +1305,21 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{959, 102}, {920, 755}}";
+            WindowBounds = "{{2568, 8}, {948, 1034}}";
         };
     };
     "PreferencesWindow.LastSelection" = GNRL;
     RecentMoveAndCopyDestinations =     (
         "file:///Applications/",
-        "file:///Volumes/Storage/Workspace/Assets/Social/",
-        "file:///Volumes/Storage/.Trashes/501/2026-11-18-1706-biz-congregation/",
-        "file:///Volumes/Storage/Keys/",
-        "file:///Volumes/Storage/",
-        "file:///Users/ymy/Library/CloudStorage/GoogleDrive-andudyun0504@gmail.com/My%20Drive/",
-        "file:///Volumes/Storage/Workspace/SDK/.Deprecated/",
-        "file:///Volumes/Storage/Job/Resume/",
-        "file:///Volumes/Storage/Assets/Artwork/World/",
-        "file:///Users/ymy/Library/Application%20Support/Codex%20Removal%20Recovery/figcraft-openpencil-20261028T113516Z-675648/files/usr/local/bin/"
+        "file:///Volumes/Archive/",
+        "file:///Volumes/Workspace/Journal/History/",
+        "file:///Volumes/Workspace/SDK/docs/",
+        "file:///Volumes/Archive/Assets/",
+        "file:///Volumes/Archive/Assets/docs/",
+        "file:///Volumes/Workspace/Job/",
+        "file:///Volumes/Workspace/Docs/Company/",
+        "file:///Volumes/Workspace/",
+        "file:///Users/ymy/Library/CloudStorage/GoogleDrive-andudyun0504@gmail.com/My%20Drive/"
     );
     RecentsArrangeGroupViewBy = "Date Last Opened";
     SGTRecentFileSearches =     (
@@ -1391,7 +1391,7 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{202, 147}, {844, 811}}";
+            WindowBounds = "{{2568, 8}, {948, 1034}}";
         };
     };
     ShowExternalHardDrivesOnDesktop = 0;
@@ -1810,7 +1810,7 @@
             ShowStatusBar = 1;
             ShowTabView = 0;
             ShowToolbar = 1;
-            WindowBounds = "{{782, 150}, {920, 1237}}";
+            WindowBounds = "{{2597, 16}, {948, 1034}}";
         };
     };
     "ViewOptionsWindow.Location" = "{750, 344}";

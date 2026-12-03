@@ -21,14 +21,18 @@ TokenBucketRateLimiter
 ai.moeru.airi
 ai.openclaw.mac
 ai.openclaw.shared
+ai.storyteller.craft-anything
 bot.molt.mac
 co.anysphere.grok-bot-computer-use
 com.Adobe.After Effects
 com.Adobe.After Effects.26.5
+com.Adobe.After Effects.27.0
 com.Adobe.Common 26.0
+com.Adobe.Common 27.0
 com.Adobe.Premiere Pro
 com.Adobe.Premiere Pro.26.0
 com.Adobe.Premiere Pro.26.5
+com.Adobe.Premiere Pro.27.0
 com.Adobe.Team Projects.2.0
 com.Box.Box-Edit
 com.Breakpad.crash_report_sender
@@ -38,7 +42,10 @@ com.adobe.AfterEffects.application
 com.adobe.CSXS.12
 com.adobe.Install.Acrobat
 com.adobe.Photoshop
+com.adobe.Photoshop.uxp_com.adobe.ccx.lrimporter
+com.adobe.Photoshop.uxp_com.adobe.ccx.start
 com.adobe.PremierePro.26
+com.adobe.PremierePro.27
 com.adobe.acc.AdobeCreativeCloud
 com.adobe.acc.AdobeDesktopService
 com.adobe.acc.HEXHelper.Renderer
@@ -53,6 +60,7 @@ com.adobe.headlightscc.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8
 com.adobe.headlightscc.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331
 com.adobe.headlightscc.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331.B5C429A0-73BD-5081-8165-A1E7C0EB6331
 com.adobe.illustrator
+com.adobe.lightroomCC
 com.adobe.mediabrowser
 com.android.Emulator
 com.anysphere.sand
@@ -279,6 +287,7 @@ com.apple.appleaccount
 com.apple.appleaccount.informationcache
 com.apple.appleaccountd
 com.apple.appleintelligencereporting
+com.apple.applescript
 com.apple.appleseed.FeedbackAssistant
 com.apple.appplaceholdersyncd
 com.apple.appstore
@@ -364,6 +373,8 @@ com.apple.dt.Xcode
 com.apple.dt.Xcode.IDEAnalyticsMetricsNotificationsService
 com.apple.dt.xcdevice
 com.apple.dt.xcodebuild
+com.apple.exchangewebservices.mailboxlocation
+com.apple.exchangewebservices.serverconfig
 com.apple.facetime.bag
 com.apple.facetimemessagestored
 com.apple.feedbackd
@@ -621,6 +632,7 @@ com.apple.systemsettingsagent
 com.apple.systemuiserver
 com.apple.talagent
 com.apple.textInput.keyboardServices.textReplacement
+com.apple.timemachine.HelperAgent
 com.apple.tipsd
 com.apple.trackpad
 com.apple.translationd
@@ -663,12 +675,14 @@ com.autodesk.Installer
 com.autodesk.Maya-2027
 com.autodesk.install
 com.borisfx.Mocha AE Plugin 2025
+com.borisfx.Mocha AE Plugin 2026.5
 com.box.Box-Device-Trust
 com.box.Box-Local-Com-Server
 com.cherpake.macrc.server
 com.cisco.meetings.shortcut
 com.cisco.webex.Cisco-WebEx-Start
 com.cisco.webex.webexmta
+com.cmuxterm.app
 com.codecanvas.app
 com.crowdcafe.windowmagnet
 com.electron.klingai
@@ -682,14 +696,17 @@ com.google.GeminiMacOS
 com.google.GeminiMacOS.launcher
 com.google.GeminiMacOS.shareddata
 com.google.Keystone.Agent
+com.google.antigravity
 com.google.antigravity-ide
 com.google.antigravity-ide.ShipIt.B5C429A0-73BD-5081-8165-A1E7C0EB6331
 com.google.drivefs
 com.google.drivefs.settings
 com.googlecode.iterm2
+com.iisacc.Alright
 com.iisacc.SocietyDriveTests
 com.iisacc.Vincent
 com.iisacc.app.whatson
+com.iisacc.calendar
 com.iisacc.congregation.painter
 com.iisacc.dreamscapes
 com.iisacc.dreamscapes.Dreamscapes
@@ -710,6 +727,7 @@ com.microsoft.office
 com.microsoft.shared
 com.microsoft.teams2.helper
 com.mortenjust.AndroidTool
+com.obsproject.obs-studio
 com.openai.chat
 com.openai.chat.RemoteFeatureFlags.4f80f7fc-6e88-4841-85b3-8c42ab64a4e1
 com.openai.chat.StatsigService
@@ -768,3 +786,4 @@ pbs
 se.quixel.bridge.plugin
 sharedfilelistd
 systemgroup.com.apple.icloud.searchpartyd.sharedsettings
+tw.ogdesign.eagle

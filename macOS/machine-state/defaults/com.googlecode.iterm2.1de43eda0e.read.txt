@@ -594,6 +594,7 @@
         "3.7.6",
         "3.6.6",
         "3.6.8",
+        "3.7.8",
         "3.7.3",
         "3.7.7"
     );
@@ -601,11 +602,13 @@
         "JetBrains Mono",
         Monaco
     );
+    NoSyncBackupUpdateLastCheck = "2026-11-21 05:27:51 +0000";
     NoSyncBrowserUpsell = 1;
     "NoSyncBrowserUpsell_selection" = 1;
     NoSyncClaudeCodeAutoRequestReviewBackfilled = 1;
     NoSyncClaudeCodeAutoSendClippingsBackfilled = 1;
     NoSyncClaudeCodeDiffModeBackfilled = 1;
+    NoSyncClaudeCodeReviewModelSelectorBackfilled = 1;
     NoSyncClaudeCodeReviewSettingsCommandBackfilled = 1;
     NoSyncClaudeCodeReviewSystemPromptCommandBackfilled = 1;
     NoSyncConfirmRunOpenFile = 1;
@@ -620,12 +623,12 @@
     NoSyncLastOSVersion = "Version 27.2.1 (Build 26B131)";
     NoSyncLastShutdownWasClean = 1;
     NoSyncLastSystemPythonVersionRequirement = "1.17";
-    NoSyncLaunchExperienceControllerRunCount = 151;
+    NoSyncLaunchExperienceControllerRunCount = 152;
     NoSyncMigratedDynamicProfileTagToFlag = 1;
     NoSyncNextAnnoyanceTime = "791102264.871547";
     NoSyncPermissionToShowTip = 0;
     NoSyncPersistentRateLimitedUpdates =     {
-        CheckForUpdatedUv = "816760506.275205";
+        CheckForUpdatedUv = "817017950.846321";
     };
     NoSyncRecordedVariables =     {
         0 =         (
@@ -1381,6 +1384,7 @@
     };
     NoSyncRemoveDeprecatedKeyMappings = 1;
     NoSyncRestoreWindowsCount = 0;
+    NoSyncRolloutBucketUseTaskIOMonitors = 93;
     NoSyncSavedWindowPositions =     {
         " 0" = "{1319, 935}";
         1 = "{1787, 953}";
@@ -1440,10 +1444,8 @@
     PromptOnQuit = 0;
     SUAutomaticallyUpdate = 1;
     SUEnableAutomaticChecks = 1;
-    SUFeedAlternateAppNameKey = iTerm;
-    SUFeedURL = "https://iterm2.com/appcasts/final_modern.xml?shard=76";
     SUHasLaunchedBefore = 1;
-    SULastCheckTime = "2026-11-18 05:55:07 +0000";
+    SULastCheckTime = "2026-11-21 05:25:52 +0000";
     SUSendProfileInfo = 0;
     SUUpdateGroupIdentifier = 118056111;
     SUUpdateRelaunchingMarker = 0;
@@ -1451,7 +1453,7 @@
     TabStyleWithAutomaticOption = 5;
     TripleClickSelectsFullWrappedLines = 0;
     VisualIndicatorForEsc = 0;
-    "iTerm Version" = "3.7.7";
+    "iTerm Version" = "3.7.8";
     kCPKSelectionViewPreferredModeKey = 0;
     kCPKSelectionViewShowHSBTextFieldsKey = 0;
 }

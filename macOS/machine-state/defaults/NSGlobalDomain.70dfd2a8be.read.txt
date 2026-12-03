@@ -48,7 +48,7 @@
     NSGlassEverEditedInBuddy = 1;
     NSGlassTintAmount = 1;
     NSLinguisticDataAssetsRequestLastInterval = 86400;
-    NSLinguisticDataAssetsRequestTime = "2026-11-19 21:42:37 +0000";
+    NSLinguisticDataAssetsRequestTime = "2026-12-02 03:51:02 +0000";
     NSLinguisticDataAssetsRequested =     (
         en,
         "en_KR",
@@ -427,11 +427,38 @@
     "com.apple.VisualIntelligence.FeatureAwareness.Screenshot" = 1;
     "com.apple.finder.SyncExtensions" =     {
         collaborationMap =         {
+            "com.adobe.acc.anc.AdobeCreativeCloud.AdobeContextMenuExtension" = 0;
+            "com.adobe.accmac.ACCFinderSync" = 1;
             "com.google.GeminiMacOS.FinderSync" = 0;
+            "com.iisacc.Alright.FinderSync" = 0;
         };
         dirMap =         {
+            "com.adobe.acc.anc.AdobeCreativeCloud.AdobeContextMenuExtension" =             (
+                "file:///"
+            );
+            "com.adobe.accmac.ACCFinderSync" =             (
+            );
             "com.google.GeminiMacOS.FinderSync" =             (
                 "file:///"
+            );
+            "com.iisacc.Alright.FinderSync" =             (
+                "file:///Volumes/Repository/",
+                "file:///System/Volumes/VM/",
+                "file:///Volumes/Workspace/",
+                "file:///System/Volumes/Data/home/",
+                "file:///System/Volumes/Preboot/",
+                "file:///System/Volumes/xarts/",
+                "file:///Users/ymy/Library/Developer/CoreDevice/DeviceFS/",
+                "file:///System/Volumes/Hardware/",
+                "file:///private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.1.434.0.aPy1vX/",
+                "file:///",
+                "file:///System/Volumes/Update/",
+                "file:///System/Volumes/iSCPreboot/",
+                "file:///private/var/run/com.apple.security.cryptexd/mnt/watchOS_24R362/",
+                "file:///private/var/folders/dl/nycl_pc13tv5mp4_qg2t03pc0000gn/T/OmahaMount-BC5B7EBB-7B7F-4E32-A0AE-75353A9ED5D0/",
+                "file:///Volumes/Recovery/",
+                "file:///Volumes/Archive/",
+                "file:///private/var/run/com.apple.security.cryptexd/mnt/com.apple.MobileAsset.MetalToolchain-v27.2.47.0.u2l3qp/"
             );
         };
     };

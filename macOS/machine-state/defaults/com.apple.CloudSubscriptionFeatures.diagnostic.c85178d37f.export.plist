@@ -67,7 +67,7 @@ bplist00×
   ]
 }Oe{
   "lastEvaluation" : {
-    "date" : "2026-11-19T21:42:33Z",
+    "date" : "2026-12-02T10:05:43Z",
     "outcome" : "appNotInstalled"
   }
 }Oø{
@@ -94,29 +94,30 @@ bplist00×
 }OÜ{
   "starts" : [
     {
-      "triggerDate" : "2026-11-16T12:17:28Z",
-      "identifier" : "8F7516F9"
+      "identifier" : "446A13ED",
+      "triggerDate" : "2026-11-30T07:23:41Z"
     },
     {
-      "triggerDate" : "2026-11-17T14:34:14Z",
-      "identifier" : "2E6014BE"
+      "identifier" : "A3BA08B7",
+      "triggerDate" : "2026-12-01T11:25:16Z"
     },
     {
-      "triggerDate" : "2026-11-18T14:34:31Z",
-      "identifier" : "DB226AD5"
+      "identifier" : "D06FB62D",
+      "triggerDate" : "2026-12-02T09:15:45Z"
     },
     {
-      "triggerDate" : "2026-11-19T05:25:37Z",
-      "identifier" : "4B4F837B"
+      "identifier" : "3A7CF93C",
+      "triggerDate" : "2026-12-02T10:05:37Z"
     },
     {
-      "triggerDate" : "2026-11-19T21:42:19Z",
-      "identifier" : "4F008D08"
+      "identifier" : "50267A07",
+      "triggerDate" : "2026-12-02T10:05:42Z"
     }
   ]
-}O+0{
+}O+3{
   "events" : [
     {
+      "triggerDate" : "2026-11-30T07:23:41Z",
       "request" : {
         "httpStatusCode" : 200,
         "capabilityHeaders" : {
@@ -126,366 +127,365 @@ bplist00×
       },
       "features" : [
         {
-          "featureID" : "mail.hide-my-email.create",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
-          "featureID" : "cloud.llm.v2",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
-          "featureID" : "ai.paperkit.image-generation",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
           "featureID" : "mail.custom-domains.transfer",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
         },
         {
           "featureID" : "cloud.llm.waitlist",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "ai.paperkit.image-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "cloud.llm.v2",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
         },
         {
           "featureID" : "ai.keyboard.emoji-generation",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
-          "featureID" : "networking.privacy.subscriber",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
-          "featureID" : "cloud.llm",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
         },
         {
           "featureID" : "home.cameras.intelligence",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : false
-        },
-        {
-          "featureID" : "networking.privacy.attestation",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
-        },
-        {
-          "featureID" : "ai.enhanced-siri",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
+          "canUse" : false,
+          "ttl" : "2026-12-01T07:23:41Z"
         },
         {
           "featureID" : "ai.apps.image-playground",
-          "ttl" : "2026-11-17T12:17:28Z",
-          "canUse" : true
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "networking.privacy.subscriber",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "cloud.llm",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "ai.enhanced-siri",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "networking.privacy.attestation",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
+        },
+        {
+          "featureID" : "mail.hide-my-email.create",
+          "canUse" : true,
+          "ttl" : "2026-12-01T07:23:41Z"
         }
       ],
-      "identifier" : "8F7516F9",
-      "completionDate" : "2026-11-16T12:17:28Z",
-      "triggerDate" : "2026-11-16T12:17:28Z"
+      "completionDate" : "2026-11-30T07:23:41Z",
+      "identifier" : "446A13ED"
     },
     {
-      "triggerDate" : "2026-11-17T14:34:14Z",
-      "identifier" : "2E6014BE",
+      "triggerDate" : "2026-12-01T11:25:16Z",
       "request" : {
+        "httpStatusCode" : 200,
         "capabilityHeaders" : {
           "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri",
           "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri"
-        },
-        "httpStatusCode" : 200
+        }
       },
       "features" : [
         {
-          "featureID" : "cloud.llm",
+          "featureID" : "mail.custom-domains.transfer",
           "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "cloud.llm.v2",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "ai.apps.image-playground",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "networking.privacy.attestation",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "ai.enhanced-siri",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "ai.paperkit.image-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
           "featureID" : "home.cameras.intelligence",
           "canUse" : false,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "ai.keyboard.emoji-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "networking.privacy.subscriber",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        },
-        {
-          "featureID" : "mail.hide-my-email.create",
-          "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
           "featureID" : "cloud.llm.waitlist",
           "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
-          "featureID" : "mail.custom-domains.transfer",
+          "featureID" : "cloud.llm.v2",
           "canUse" : true,
-          "ttl" : "2026-11-18T14:34:14Z"
-        }
-      ],
-      "completionDate" : "2026-11-17T14:34:14Z"
-    },
-    {
-      "triggerDate" : "2026-11-18T14:34:31Z",
-      "identifier" : "DB226AD5",
-      "request" : {
-        "capabilityHeaders" : {
-          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri",
-          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri"
-        },
-        "httpStatusCode" : 200
-      },
-      "features" : [
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "canUse" : true,
-          "featureID" : "cloud.llm"
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "canUse" : false,
-          "featureID" : "home.cameras.intelligence"
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "canUse" : true,
-          "featureID" : "ai.paperkit.image-generation"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
           "featureID" : "ai.keyboard.emoji-generation",
           "canUse" : true,
-          "ttl" : "2026-11-19T14:34:32Z"
+          "ttl" : "2026-12-02T11:25:16Z"
+        },
+        {
+          "featureID" : "cloud.llm",
+          "canUse" : true,
+          "ttl" : "2026-12-02T11:25:16Z"
+        },
+        {
+          "featureID" : "ai.enhanced-siri",
+          "canUse" : true,
+          "ttl" : "2026-12-02T11:25:16Z"
+        },
+        {
+          "featureID" : "ai.apps.image-playground",
+          "canUse" : true,
+          "ttl" : "2026-12-02T11:25:16Z"
+        },
+        {
+          "featureID" : "networking.privacy.subscriber",
+          "canUse" : true,
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
           "featureID" : "networking.privacy.attestation",
           "canUse" : true,
-          "ttl" : "2026-11-19T14:34:32Z"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
-          "featureID" : "networking.privacy.subscriber",
+          "featureID" : "ai.paperkit.image-generation",
           "canUse" : true,
-          "ttl" : "2026-11-19T14:34:32Z"
+          "ttl" : "2026-12-02T11:25:16Z"
         },
         {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "featureID" : "ai.enhanced-siri",
-          "canUse" : true
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "featureID" : "cloud.llm.v2",
-          "canUse" : true
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
           "featureID" : "mail.hide-my-email.create",
-          "canUse" : true
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "featureID" : "ai.apps.image-playground",
-          "canUse" : true
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "featureID" : "cloud.llm.waitlist",
-          "canUse" : true
-        },
-        {
-          "ttl" : "2026-11-19T14:34:32Z",
-          "featureID" : "mail.custom-domains.transfer",
-          "canUse" : true
+          "canUse" : true,
+          "ttl" : "2026-12-02T11:25:16Z"
         }
       ],
-      "completionDate" : "2026-11-18T14:34:32Z"
+      "completionDate" : "2026-12-01T11:25:16Z",
+      "identifier" : "A3BA08B7"
     },
     {
-      "triggerDate" : "2026-11-19T05:25:37Z",
-      "identifier" : "4B4F837B",
+      "triggerDate" : "2026-12-02T09:15:45Z",
       "request" : {
         "httpStatusCode" : 200,
         "capabilityHeaders" : {
-          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri",
-          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri"
+          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri",
+          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri"
         }
       },
-      "completionDate" : "2026-11-19T05:25:40Z",
       "features" : [
-        {
-          "featureID" : "home.cameras.intelligence",
-          "canUse" : false,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "mail.hide-my-email.create",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "ai.keyboard.emoji-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "ai.enhanced-siri",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "mail.custom-domains.transfer",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "cloud.llm.waitlist",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "networking.privacy.attestation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
         {
           "featureID" : "ai.apps.image-playground",
           "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "networking.privacy.subscriber",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "ai.paperkit.image-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
-        },
-        {
-          "featureID" : "cloud.llm.v2",
-          "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
+          "ttl" : "2026-12-03T09:15:46Z"
         },
         {
           "featureID" : "cloud.llm",
           "canUse" : true,
-          "ttl" : "2026-11-20T05:25:40Z"
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "networking.privacy.attestation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "mail.hide-my-email.create",
+          "canUse" : false,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "ai.paperkit.image-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "ai.keyboard.emoji-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "cloud.llm.waitlist",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "ai.enhanced-siri",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "home.cameras.intelligence",
+          "canUse" : false,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "networking.privacy.subscriber",
+          "canUse" : false,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "cloud.llm.v2",
+          "canUse" : true,
+          "ttl" : "2026-12-03T09:15:46Z"
+        },
+        {
+          "featureID" : "mail.custom-domains.transfer",
+          "canUse" : false,
+          "ttl" : "2026-12-03T09:15:46Z"
         }
-      ]
+      ],
+      "completionDate" : "2026-12-02T09:15:46Z",
+      "identifier" : "D06FB62D"
     },
     {
-      "triggerDate" : "2026-11-19T21:42:19Z",
-      "identifier" : "4F008D08",
+      "triggerDate" : "2026-12-02T10:05:37Z",
       "request" : {
         "httpStatusCode" : 200,
         "capabilityHeaders" : {
-          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri",
-          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri"
+          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri",
+          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri"
         }
       },
-      "completionDate" : "2026-11-19T21:42:33Z",
       "features" : [
         {
           "featureID" : "ai.enhanced-siri",
           "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "networking.privacy.subscriber",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "networking.privacy.attestation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "mail.custom-domains.transfer",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "ai.keyboard.emoji-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "ai.paperkit.image-generation",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "mail.hide-my-email.create",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "home.cameras.intelligence",
-          "canUse" : false,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "cloud.llm.v2",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
-        },
-        {
-          "featureID" : "cloud.llm.waitlist",
-          "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
+          "ttl" : "2026-12-03T10:05:37Z"
         },
         {
           "featureID" : "cloud.llm",
           "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "ai.keyboard.emoji-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
         },
         {
           "featureID" : "ai.apps.image-playground",
           "canUse" : true,
-          "ttl" : "2026-11-20T21:42:33Z"
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "mail.hide-my-email.create",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "networking.privacy.subscriber",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "mail.custom-domains.transfer",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "cloud.llm.v2",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "cloud.llm.waitlist",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "home.cameras.intelligence",
+          "canUse" : false,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "networking.privacy.attestation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
+        },
+        {
+          "featureID" : "ai.paperkit.image-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:37Z"
         }
-      ]
+      ],
+      "completionDate" : "2026-12-02T10:05:38Z",
+      "identifier" : "3A7CF93C"
+    },
+    {
+      "triggerDate" : "2026-12-02T10:05:42Z",
+      "request" : {
+        "httpStatusCode" : 200,
+        "capabilityHeaders" : {
+          "softwareCapabilityHeader" : "cloud.llm, ai.apps.image-playground, ai.paperkit.image-generation, ai.keyboard.emoji-generation, cloud.llm.v2, ai.enhanced-siri",
+          "hardwareCapabilityHeader" : "cloud.llm, llm, cloud.llm.v2, ai.enhanced-siri"
+        }
+      },
+      "features" : [
+        {
+          "featureID" : "ai.apps.image-playground",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "mail.custom-domains.transfer",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "cloud.llm",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "ai.paperkit.image-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "home.cameras.intelligence",
+          "canUse" : false,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "ai.keyboard.emoji-generation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "mail.hide-my-email.create",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "cloud.llm.waitlist",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "networking.privacy.subscriber",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "networking.privacy.attestation",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "ai.enhanced-siri",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        },
+        {
+          "featureID" : "cloud.llm.v2",
+          "canUse" : true,
+          "ttl" : "2026-12-03T10:05:43Z"
+        }
+      ],
+      "completionDate" : "2026-12-02T10:05:43Z",
+      "identifier" : "50267A07"
     }
   ]
 }   : Z { € ¢ ¸ Çgüo
-kK                           7
+kK                           7‚

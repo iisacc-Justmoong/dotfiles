@@ -1,16 +1,8 @@
 {
-    "BundleIdRedactor.lastRolloverDay" = "2026-11-19 00:00:00 +0000";
-    "BundleIdRedactor.salt" = {length = 32, bytes = 0x3de3a09f 2e9c996a 03cb4f50 e5d318df ... 5d0e4ef6 b4e3d0f5 };
+    "BundleIdRedactor.lastRolloverDay" = "2026-12-03 00:00:00 +0000";
+    "BundleIdRedactor.salt" = {length = 32, bytes = 0x2f414ccd 143e4a75 aac7cdb9 168148dc ... 80a5f4be ed2d9eef };
     "BundleIdRedactor.seenBundleIds" =     (
         "com.apple.ScreenTimeNotifications",
-        "com.apple.mail",
-        "com.anysphere.sand",
-        "com.openai.codex",
-        "com.apple.BTMNotificationAgent",
-        "com.apple.MobileSMS",
-        "com.todesktop.230313mzl4w4u92",
-        "com.apple.Passwords",
-        "com.apple.iCal",
-        "com.apple.Photos"
+        "com.google.GeminiMacOS"
     );
 }

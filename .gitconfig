@@ -21,3 +21,5 @@
 	path = git-xet
 	args = transfer
 	concurrent = true
+[include]
+	path = ~/Library/Application Support/Gitea/GitMirror/gitconfig

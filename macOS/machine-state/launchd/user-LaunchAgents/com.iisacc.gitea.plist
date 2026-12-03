@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.iisacc.gitea</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/bash</string>
+		<string>-c</string>
+		<string>set -o pipefail
+volume_uuid=$(/usr/sbin/diskutil info -plist /Volumes/Repository 2&gt;/dev/null | /usr/bin/plutil -extract VolumeUUID raw -o - - 2&gt;/dev/null) || {
+  printf '%s\n' 'Repository volume is not available; waiting for it to be mounted.' &gt;&amp;2
+  exit 1
+}
+if [ "$volume_uuid" != "8480CE76-5900-3C5D-A0EC-5CA7C1F0EA72" ]; then
+  printf '%s\n' 'The expected Repository volume is not mounted at /Volumes/Repository.' &gt;&amp;2
+  exit 1
+fi
+exec /opt/homebrew/opt/gitea/bin/gitea web --work-path /Volumes/Repository/gitea --config /Volumes/Repository/gitea/custom/conf/app.ini
+</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>ExitTimeOut</key>
+	<integer>60</integer>
+	<key>Umask</key>
+	<integer>63</integer>
+	<key>WorkingDirectory</key>
+	<string>/Users/ymy</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+	</dict>
+	<key>StandardOutPath</key>
+	<string>/Users/ymy/Library/Logs/Gitea/launchd.out.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/ymy/Library/Logs/Gitea/launchd.err.log</string>
+</dict>
+</plist>

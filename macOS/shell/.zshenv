@@ -1,5 +1,8 @@
 #!/bin/zsh
 
+export IISACC_WORKSPACE_ROOT="/Volumes/Workspace"
+typeset _iisacc_retired_workspace="/Volumes/Storage/Workspace"
+
 # Refresh inherited SDK search paths after checkout and installation relocation.
 for sdk_path_variable in PATH CMAKE_PREFIX_PATH CMAKE_INCLUDE_PATH CMAKE_LIBRARY_PATH CPATH C_INCLUDE_PATH CPLUS_INCLUDE_PATH LIBRARY_PATH PKG_CONFIG_PATH DYLD_FALLBACK_LIBRARY_PATH DYLD_LIBRARY_PATH DYLD_FRAMEWORK_PATH QML2_IMPORT_PATH QT_QML_IMPORT_PATH QT_PLUGIN_PATH LVRS_PREFIX LVRS_HOST_PREFIX LVRS_PLATFORMS_ROOT LVRS_ROOT; do
   sdk_path_value="${(P)sdk_path_variable}"
@@ -11,12 +14,13 @@ for sdk_path_variable in PATH CMAKE_PREFIX_PATH CMAKE_INCLUDE_PATH CMAKE_LIBRARY
   sdk_old_prefix="$HOME/.local/lvrs"
   sdk_new_prefix="$HOME/.local/SDK/LVRS"
   sdk_path_value="${sdk_path_value//$sdk_old_prefix/$sdk_new_prefix}"
-  sdk_old_prefix="/Volumes/Storage/Workspace/lib/"
-  sdk_new_prefix="/Volumes/Storage/Workspace/SDK/"
+  sdk_old_prefix="$_iisacc_retired_workspace/lib/"
+  sdk_new_prefix="$IISACC_WORKSPACE_ROOT/SDK/"
   sdk_path_value="${sdk_path_value//$sdk_old_prefix/$sdk_new_prefix}"
+  sdk_path_value="${sdk_path_value//$_iisacc_retired_workspace\//$IISACC_WORKSPACE_ROOT/}"
   [[ -z "$sdk_path_value" ]] || export "$sdk_path_variable=$sdk_path_value"
 done
-unset sdk_path_variable sdk_path_value sdk_package_name sdk_old_prefix sdk_new_prefix
+unset sdk_path_variable sdk_path_value sdk_package_name sdk_old_prefix sdk_new_prefix _iisacc_retired_workspace
 
 _pathvar_prepend_unique() {
   typeset var_name="$1"
@@ -37,7 +41,7 @@ export XDG_DATA_HOME="${XDG_DATA_HOME:-$HOME/.local/share}"
 export LANG="${LANG:-en_US.UTF-8}"
 
 # Keep the CLI available before installation or after removing the install prefix.
-export LVRS_PROJECT_ROOT="/Volumes/Storage/Workspace/SDK/LVRS"
+export LVRS_PROJECT_ROOT="$IISACC_WORKSPACE_ROOT/SDK/LVRS"
 for lvrs_cli_path in "$LVRS_PROJECT_ROOT/build/rust-cli/debug" "$LVRS_PROJECT_ROOT/build/rust-cli/release"; do
   if [[ -x "$lvrs_cli_path/lvrs" ]]; then
     _pathvar_prepend_unique PATH "$lvrs_cli_path"
@@ -92,7 +96,7 @@ fi
 
 # Use system-installed toolchains, including when inheriting a retired Workspace path.
 typeset -a system_toolchain_path
-system_toolchain_path=( ${path:#/Volumes/Storage/Workspace/SDK/Toolchains/*} )
+system_toolchain_path=( ${path:#$IISACC_WORKSPACE_ROOT/SDK/Toolchains/*} )
 path=( "${system_toolchain_path[@]}" )
 unset system_toolchain_path
 

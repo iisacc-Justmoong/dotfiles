@@ -1,7 +1,7 @@
 {
     "Cloud Sync Enabled" = 1;
     "Cloud Sync Enabled Modification Date" = "2026-01-17 08:57:23 +0000";
-    "Enable Offline Mode For Apple Intelligence" = 0;
+    "Enable Offline Mode For Apple Intelligence" = 1;
     "MultiUser VoiceIdentification Enabled" = 0;
     "Output Voice" =     {
         Custom = 1;
@@ -45,22 +45,22 @@
     );
     SiriAvailability =     {
         allCapabilities =         {
-            fullUODCapabilities = 15;
-            hybridCapabilities = 9;
-            linwoodCapabilities = 16383;
-            saeCapabilities = 63;
+            fullUODCapabilities = 7;
+            hybridCapabilities = 1;
+            linwoodCapabilities = 16343;
+            saeCapabilities = 55;
             visualIntelligenceCapabilities = 21;
         };
         bootUUID = "89FE5416-4E97-4511-8BDB-6ED2CCE2F70C";
-        currentOrchestrationMode = 5;
-        desiredOrchestrationMode = 5;
-        desiredOrchestrationModeIfEnabled = 5;
-        isAvailable = 1;
+        currentOrchestrationMode = 0;
+        desiredOrchestrationMode = 0;
+        desiredOrchestrationModeIfEnabled = 4;
+        isAvailable = 0;
         linwoodEverAvailable = 1;
         restrictionReasons = 0;
         siriLocale = "en-US";
-        status = 0;
-        unavailabilityReasons = 0;
+        status = 1;
+        unavailabilityReasons = 128;
     };
     "Use device speaker for TTS" = 2;
 }

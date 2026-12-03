@@ -1,7 +1,7 @@
 {
     SpacesDisplayConfiguration =     {
         "Management Data" =         {
-            Age = "9627.485741541672";
+            Age = "59125.20912429166";
             "Management Mode" = 1;
             Monitors =             (
                                 {
@@ -39,20 +39,56 @@
                 },
                                 {
                     "Current Space" =                     {
-                        ManagedSpaceID = 6;
-                        id64 = 6;
+                        ManagedSpaceID = 1200;
+                        id64 = 1200;
                         type = 0;
                         uuid = "D792EFCF-FF85-4AC2-BD07-722CE0A3EE53";
                     };
                     "Display Identifier" = "2C9DB48E-D6CA-4EE6-8898-5FDC6078E8A1";
                     Spaces =                     (
                                                 {
-                            ManagedSpaceID = 6;
-                            id64 = 6;
+                            ManagedSpaceID = 1200;
+                            id64 = 1200;
                             type = 0;
                             uuid = "D792EFCF-FF85-4AC2-BD07-722CE0A3EE53";
                         }
                     );
+                },
+                                {
+                    "Current Space" =                     {
+                        ManagedSpaceID = 1209;
+                        id64 = 1209;
+                        type = 0;
+                        uuid = "8A6CC2C9-BF2E-4DD6-846F-146A9B7136FF";
+                    };
+                    "Display Identifier" = "A7AEA515-4E47-49CD-9385-83601325BEC2";
+                    Spaces =                     (
+                                                {
+                            ManagedSpaceID = 1209;
+                            id64 = 1209;
+                            type = 0;
+                            uuid = "8A6CC2C9-BF2E-4DD6-846F-146A9B7136FF";
+                        }
+                    );
+                },
+                                {
+                    "Collapsed Space" =                     {
+                        AutoCreated = 1;
+                        ManagedSpaceID = 856;
+                        id64 = 856;
+                        type = 0;
+                        uuid = "7D7B2E25-9A98-4293-98E1-76FE176E0F65";
+                    };
+                    "Display Identifier" = "C7DF88F9-FC62-441D-97AC-FFD736119ABA";
+                },
+                                {
+                    "Collapsed Space" =                     {
+                        ManagedSpaceID = 401;
+                        id64 = 401;
+                        type = 0;
+                        uuid = "5161D66F-7847-4902-97F1-885125DC55F5";
+                    };
+                    "Display Identifier" = "6974C6F6-141B-41A4-9042-308830A3F40B";
                 },
                                 {
                     "Collapsed Space" =                     {
@@ -65,12 +101,12 @@
                 }
             );
             Primary =             {
-                CreatedCount = 1;
-                DeletedCount = 1;
-                LifetimeEntryCount = 1;
-                LifetimeMax = "5.126744541666994";
-                LifetimeMin = "5.126744541666994";
-                LifetimeSum = "5.126744541666994";
+                CreatedCount = 0;
+                DeletedCount = 0;
+                LifetimeEntryCount = 0;
+                LifetimeMax = 0;
+                LifetimeMin = 0;
+                LifetimeSum = 0;
                 PersistedCount = 0;
             };
             Secondary =             {
@@ -111,26 +147,37 @@
                         {
                 name = "";
                 windows =                 (
-                    162,
-                    123,
-                    95,
-                    67,
+                    141,
+                    40809,
+                    40807,
+                    41371,
+                    41436,
+                    41434,
+                    41202,
                     44,
                     42,
-                    175,
-                    16
+                    8257,
+                    38552
                 );
             },
                         {
                 name = "D792EFCF-FF85-4AC2-BD07-722CE0A3EE53";
                 windows =                 (
-                    191,
-                    139,
-                    96,
-                    45,
-                    43,
-                    176,
-                    17
+                    23832,
+                    23831,
+                    36166,
+                    36154,
+                    36101,
+                    40978
+                );
+            },
+                        {
+                name = "8A6CC2C9-BF2E-4DD6-846F-146A9B7136FF";
+                windows =                 (
+                    41613,
+                    10174,
+                    41157,
+                    41123
                 );
             }
         );
